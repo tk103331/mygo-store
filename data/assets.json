@@ -1014,6 +1014,11 @@
     "etag": "\"9b0a214ea2c012b7d9dca67854d249c5\"",
     "size": 1032
   },
+  "assets/icons/gophony.webp": {
+    "url": "https://awesomemygo.dev/icons/gophony.webp",
+    "etag": "\"c0043c40df6249562fbe19d424bde6c0\"",
+    "size": 5254
+  },
   "assets/icons/gorequest.webp": {
     "url": "https://awesomemygo.dev/icons/gorequest.webp",
     "etag": "\"b6d8c671b2754980a635f7400ea2b85b\"",
@@ -4441,6 +4446,11 @@
     "url": "https://awesomemygo.dev/shots/gopaste.webp",
     "etag": "\"d1267c4462ca2bbca2d3500a20506413\"",
     "size": 18676
+  },
+  "assets/shots/gophony.webp": {
+    "url": "https://awesomemygo.dev/shots/gophony.webp",
+    "etag": "\"8018cd28be1589c1fab718a1a715a34b\"",
+    "size": 79572
   },
   "assets/shots/gorequest.webp": {
     "url": "https://awesomemygo.dev/shots/gorequest.webp",
