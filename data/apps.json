@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
-  "asOf": "2026-12-09",
-  "syncedAt": "2026-12-09T16:48:30Z",
+  "asOf": "2026-12-10",
+  "syncedAt": "2026-12-10T18:16:42Z",
   "apps": [
     {
       "slug": "2048",
@@ -176,8 +176,8 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows 10/11용 로컬 우선 메일 클라이언트로, 브라우저도 WebView2도 포함하지 않습니다. 메일 주소와 비밀번호만 입력하면 서버 설정을 자동으로 찾아 주고, 여러 계정을 통합 받은편지함으로 모아 IMAP과 SMTP로 주고받으며, 메일을 SQLite에 캐시해 오프라인에서도 읽고 검색할 수 있습니다. HTML 메일은 일반 텍스트로 표시되고, 받은 첨부 파일은 아직 열 수 없습니다."
       },
       "added": "2026-12-02T03:02:30Z",
-      "score": 44.1,
-      "likes": 2,
+      "score": 45.2,
+      "likes": 3,
       "stars": 0,
       "license": "MIT",
       "icon": "assets/icons/ae-mail.webp",
@@ -283,7 +283,7 @@
         "ko": "Agent Discord Presence의 데스크톱 앱으로, MyGo의 네이티브 UI로 그렸고 웹 뷰가 없습니다. Codex, Claude Code, OpenCode, Pi, DeepSeek Harness 세션을 Discord에 표시하는 로컬 서비스는 별도의 Node.js npm 패키지입니다. 앱에서는 표시할 세션을 고르고, 에이전트별 모양과 요약을 설정하고, Discord 프로필 카드를 미리 보며, 트레이 빠른 패널도 쓸 수 있습니다."
       },
       "added": "2026-11-14T02:29:31Z",
-      "score": 41.1,
+      "score": 38.4,
       "likes": 0,
       "stars": 7,
       "license": "MIT",
@@ -459,9 +459,9 @@
         "ko": "로컬 Python 엔진의 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그렸습니다. 엔진은 한 줄 아이디어나 PRD로 Agent 아키텍처 계획을 세우고 확인할 질문과 컴포넌트 선택 이유를 정리합니다. 코드 골격은 Codex, Claude Code 같은 내 AI 코딩 도구가 쓰고, 엔진이 PRD와 대조해 검수합니다. 엔진 자체는 Python으로 따로 만들어졌고 DeepSeek 등 모델의 API 키가 필요합니다."
       },
       "added": "2026-11-11T02:28:27Z",
-      "score": 63.7,
+      "score": 63.8,
       "likes": 1,
-      "stars": 39,
+      "stars": 40,
       "license": "MIT",
       "icon": "assets/icons/agent-workshop.webp",
       "shot": "assets/shots/agent-workshop.webp"
@@ -741,10 +741,10 @@
         "ko": "MyGo의 네이티브 UI와 GPU 셰이더로 그린 이미지 뷰어 겸 빠른 편집기로, 웹 뷰 없는 순수 Go 단일 바이너리입니다. AVIF, HEIC, JPEG XL, OpenEXR, 9가지 카메라 RAW를 포함한 28가지 형식을 열고 색 보정, 자르기, 수평 맞추기, 주석을 지원합니다. 주 대상은 Windows로, 풀 센서 RAW 현상과 HDR 표시는 Windows가 필요하며 macOS·Linux 빌드는 크로스 컴파일로 만들 수 있습니다."
       },
       "added": "2026-12-07T02:32:13Z",
-      "score": 27.8,
+      "score": 41.8,
       "likes": 0,
       "stars": 1,
-      "license": null,
+      "license": "MIT",
       "icon": "assets/icons/aicsiy.webp",
       "shot": "assets/shots/aicsiy.webp"
     },
@@ -1309,9 +1309,9 @@
         "ko": "macOS, Windows, Linux용 리치 텍스트 문서 편집기로, 화면 전체를 MyGo의 네이티브 UI로 그리며 WebView나 Electron을 쓰지 않습니다. Arc처럼 폴더마다 고유한 색의 스페이스, 세로 사이드바, 스페이스를 넘나드는 즐겨찾기를 두고, 표, 백링크, 전체 텍스트 검색, 최대 4개 문서 분할 편집을 지원합니다. Markdown을 가져오고 내보낼 수 있으며, 현재 초기 프리뷰 단계입니다."
       },
       "added": "2026-11-09T10:04:43Z",
-      "score": 96.4,
-      "likes": 19,
-      "stars": 1245,
+      "score": 96.6,
+      "likes": 20,
+      "stars": 1294,
       "license": "MIT",
       "icon": "assets/icons/arcmd.webp",
       "shot": "assets/shots/arcmd.webp"
@@ -1346,9 +1346,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 aria2용 다운로드 관리자입니다. 이 컴퓨터에서 이미 실행 중인 aria2c RPC에 먼저 연결하고, 없으면 직접 실행해 관리합니다. HTTP, HTTPS, FTP, SFTP 다운로드와 미러 병합, Metalink 가져오기를 지원하며, 완료된 파일은 붙여 넣은 체크섬으로 검증할 수 있습니다. 로컬 127.0.0.1의 aria2에만 연결하며 BitTorrent와 마그넷 링크는 지원하지 않습니다."
       },
       "added": "2026-12-01T15:18:23Z",
-      "score": 48.0,
+      "score": 49.7,
       "likes": 0,
-      "stars": 2,
+      "stars": 3,
       "license": "MIT",
       "icon": "assets/icons/ariago.webp",
       "shot": "assets/shots/ariago.webp"
@@ -1383,7 +1383,7 @@
       "added": "2026-11-05T00:49:28Z",
       "score": 76.4,
       "likes": 2,
-      "stars": 216,
+      "stars": 217,
       "license": "AGPL-3.0",
       "icon": "assets/icons/arion.webp",
       "shot": "assets/shots/arion.webp"
@@ -1489,9 +1489,9 @@
         "ko": "MyGo와 웹 프런트엔드로 만든 AI 에이전트용 로컬 게이트웨이입니다. 요청이 모델 제공업체로 가기 전에 기기에서 비밀 키, 이메일 주소, 전화번호 같은 민감한 내용을 찾아 정책에 따라 경고, 차단, 마스킹하고, 응답에서는 원래 값으로 되돌릴 수 있습니다. Codex, Claude, Grok 구독과 여러 API 제공업체를 하나의 엔드포인트로 묶고 모델 라우팅, 장애 조치, 요청 기록을 제공합니다."
       },
       "added": "2026-11-16T02:31:59Z",
-      "score": 85.7,
+      "score": 85.8,
       "likes": 1,
-      "stars": 649,
+      "stars": 654,
       "license": "Apache-2.0",
       "icon": "assets/icons/astrlink.webp",
       "shot": "assets/shots/astrlink.webp"
@@ -1562,9 +1562,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 macOS·Windows 클라이언트로, 여러 aTrust 제로 트러스트 게이트웨이에 동시에 로그인합니다. 게이트웨이마다 독립된 터널과 로컬 SOCKS5 포트를 두고, 통합 SOCKS5 입구가 대상 리소스를 게시한 게이트웨이로 연결을 넘깁니다. 전역 TUN을 켜면 프록시 설정 없이 내부망에 접근할 수 있으며, Windows에서는 아직 실험 단계입니다."
       },
       "added": "2026-11-07T08:59:06Z",
-      "score": 53.2,
+      "score": 53.7,
       "likes": 0,
-      "stars": 8,
+      "stars": 9,
       "license": "AGPL-3.0",
       "icon": "assets/icons/atrust-hub.webp",
       "shot": "assets/shots/atrust-hub.webp"
@@ -1600,7 +1600,7 @@
       "added": "2026-11-05T00:46:37Z",
       "score": 87.6,
       "likes": 1,
-      "stars": 1835,
+      "stars": 1852,
       "license": "AGPL-3.0",
       "icon": "assets/icons/atvloadly.webp",
       "shot": "assets/shots/atvloadly.webp"
@@ -2139,7 +2139,7 @@
         "ko": "하얼빈이공대학 학사 시스템용 데스크톱 클라이언트입니다. 로그인할 때 모든 데이터를 한 번에 동기화하고 이후에는 로컬 캐시를 읽어 오프라인에서도 쓸 수 있습니다. 시간표, 학교의 5점제로 계산한 성적과 GPA, 시험 일정, 교육과정 대비 학점 진행 상황을 볼 수 있습니다. MyGo의 네이티브 UI로 빌드하는 것은 Windows·Linux 데스크톱 버전이며, 웹, 유저스크립트, Android, 터미널 버전은 따로 만듭니다."
       },
       "added": "2026-12-03T02:41:16Z",
-      "score": 64.4,
+      "score": 64.7,
       "likes": 0,
       "stars": 10,
       "license": "MIT",
@@ -2176,9 +2176,9 @@
         "ko": "Windows, macOS, Linux용 BIGO 라이브 방송 녹화 앱으로, MyGo의 네이티브 UI로 그렸습니다. 쿠키 하나를 복사해 BIGO 계정으로 로그인하면 방송 시작 알림을 기다리고(보조 수단으로 폴링도 선택 가능), 방송을 원본 화질 그대로 재인코딩 없이 MKV로 저장합니다. FFmpeg로 MKV, MP4, TS 사본을 따로 만들 수도 있으며, FFmpeg는 앱이 대신 설치해 줍니다."
       },
       "added": "2026-11-05T08:28:47Z",
-      "score": 59.0,
-      "likes": 1,
-      "stars": 10,
+      "score": 61.0,
+      "likes": 2,
+      "stars": 11,
       "license": "MIT",
       "icon": "assets/icons/bigo-live-recorder.webp",
       "shot": "assets/shots/bigo-live-recorder.webp"
@@ -2212,9 +2212,9 @@
         "ko": "MyGo의 네이티브 UI로 그린, Bilibili 영상을 보는 대신 듣기 위한 크로스플랫폼 앱입니다. 검색 결과, 구독, 즐겨찾기, 재생목록을 재생하며 자막, 챕터, 탄막 목록, 커뮤니티 기반 광고 구간 건너뛰기를 지원합니다. 오디오는 순수 Go 엔진으로 처리해 webview가 필요 없습니다. Windows, macOS, Linux에서 동작하며 앱 안에서 업데이트됩니다."
       },
       "added": "2026-11-05T05:07:41Z",
-      "score": 77.1,
+      "score": 77.2,
       "likes": 3,
-      "stars": 83,
+      "stars": 85,
       "license": "Apache-2.0",
       "icon": "assets/icons/bili-fm.webp",
       "shot": "assets/shots/bili-fm.webp"
@@ -2323,9 +2323,9 @@
         "ko": "macOS, Windows, Linux용 무료 오픈 소스 블록 노트 앱으로, MyGo의 네이티브 UI로 그렸습니다. 노트는 일반 .md 파일로 내 컴퓨터에 저장되며 가입도 인터넷 연결도 필요 없습니다. 문단을 통째로 끌어 옮기고 장을 접을 수 있고, 편집할 때마다 기록을 로컬에 남기며, AI 수정은 차이를 먼저 보여 주고 확인해야 반영합니다. WebDAV나 Git 동기화는 선택 확장으로 추가합니다."
       },
       "added": "2026-11-22T09:59:47Z",
-      "score": 67.9,
+      "score": 68.4,
       "likes": 2,
-      "stars": 7,
+      "stars": 8,
       "license": "Apache-2.0",
       "icon": "assets/icons/block.webp",
       "shot": "assets/shots/block.webp"
@@ -2503,7 +2503,7 @@
       "added": "2026-11-09T02:30:16Z",
       "score": 82.3,
       "likes": 3,
-      "stars": 1393,
+      "stars": 1394,
       "license": "NOASSERTION",
       "icon": "assets/icons/bowel.webp",
       "shot": "assets/shots/bowel.webp"
@@ -2857,9 +2857,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows·macOS용 캔들 차트 앱으로, 조작감을 TradingView에 맞췄습니다. Binance 현물과 무기한 선물, CME 선물, 미국·A주·홍콩 주식을 공개 시세로 보여 주며 계정도 API 키도 필요 없습니다. 지표 28종, Pine Script 가져오기, 손익비 계산이 있는 그리기 도구를 갖췄고, 한 창에 차트를 최대 8개까지 띄울 수 있습니다."
       },
       "added": "2026-11-05T05:57:31Z",
-      "score": 76.8,
+      "score": 77.0,
       "likes": 2,
-      "stars": 149,
+      "stars": 158,
       "license": "MIT",
       "icon": "assets/icons/candle.webp",
       "shot": "assets/shots/candle.webp"
@@ -2964,9 +2964,9 @@
         "ko": "Windows, macOS, Linux / Steam Deck용 Carryover 데스크톱 버전으로, MyGo의 네이티브 UI로 그렸고 Android 앱은 따로 만들어집니다. 게임 전에 최신 세이브를 내려받고 종료하면 올리며, Carryover 자체 런처나 Steam 어디서 시작해도 됩니다. rclone이 내장되어 Google Drive, Dropbox, OneDrive, WebDAV, SFTP, SMB를 쓸 수 있습니다."
       },
       "added": "2026-11-27T02:31:44Z",
-      "score": 76.5,
+      "score": 76.6,
       "likes": 3,
-      "stars": 41,
+      "stars": 42,
       "license": "GPL-3.0",
       "icon": "assets/icons/carryover.webp",
       "shot": "assets/shots/carryover.webp"
@@ -3502,7 +3502,7 @@
       "added": "2026-11-05T00:51:08Z",
       "score": 52.4,
       "likes": 1,
-      "stars": 113,
+      "stars": 114,
       "license": null,
       "icon": "assets/icons/clash-traffic.webp",
       "shot": "assets/shots/clash-traffic.webp"
@@ -3570,9 +3570,9 @@
         "ko": "macOS용 오픈소스 디스크 정리 도구. 불필요한 파일을 지우고, 디스크를 무엇이 차지하는지 보여주며, 큰 파일과 비슷한 사진을 찾고, 앱을 잔여 파일까지 삭제하고, Claude Code·Codex 같은 AI 도구가 쓰는 skills도 관리합니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 76.5,
+      "score": 76.6,
       "likes": 0,
-      "stars": 141,
+      "stars": 144,
       "license": "MIT",
       "icon": "assets/icons/cleanzo.webp",
       "shot": "assets/shots/cleanzo.webp"
@@ -3642,9 +3642,9 @@
         "ko": "Mac용 오픈소스 클립보드 기록. 복사한 텍스트, 링크, 코드, 이미지와 자주 쓰는 스니펫을 보관하고, ⌘⇧V로 하나를 골라 원래 자리에 붙여 넣습니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 65.4,
+      "score": 65.8,
       "likes": 0,
-      "stars": 10,
+      "stars": 11,
       "license": "MIT",
       "icon": "assets/icons/clipnest.webp",
       "shot": "assets/shots/clipnest.webp"
@@ -3957,9 +3957,9 @@
         "ko": "Claude Code, Codex, OpenCode, Pi 에이전트를 내 컴퓨터에서 돌리는 작업 공간입니다. 줌 뷰 하나로 기기에서 개별 에이전트의 터미널까지 들어가고, 옆에는 노트와 브라우저 카드가 놓입니다. 휴대폰에서도 같은 팀에 접속할 수 있고, 에이전트끼리는 cookrew CLI로 대화합니다. 이 항목은 MyGo의 네이티브 UI로 그린 네이티브 이식판이며, 배포 중인 macOS·Windows 앱은 Electron으로 만들어졌습니다."
       },
       "added": "2026-12-03T02:41:16Z",
-      "score": 55.4,
+      "score": 56.0,
       "likes": 0,
-      "stars": 6,
+      "stars": 7,
       "license": "NOASSERTION",
       "icon": "assets/icons/cookrew.webp",
       "shot": "assets/shots/cookrew.webp"
@@ -4450,9 +4450,9 @@
         "ko": "MyGo의 네이티브 UI로 그린, 계정이 필요 없는 로컬 API 클라이언트입니다. HTTP, SSE, WebSocket 요청을 보내고 curl과 Postman v2.1·Bruno 컬렉션을 가져오며, curl과 Postman으로 내보냅니다. 환경, 암호화된 비밀 값, 쿠키, 기록은 기기에 저장됩니다. 선택형 CLI도 있으며, 설치 파일은 macOS Apple Silicon용뿐이고 다른 플랫폼은 소스로 빌드합니다."
       },
       "added": "2026-11-06T00:53:33Z",
-      "score": 65.0,
+      "score": 65.2,
       "likes": 1,
-      "stars": 28,
+      "stars": 29,
       "license": "MIT",
       "icon": "assets/icons/curlgo.webp",
       "shot": "assets/shots/curlgo.webp"
@@ -4557,7 +4557,7 @@
       "added": "2026-11-09T02:30:16Z",
       "score": 80.4,
       "likes": 3,
-      "stars": 447,
+      "stars": 446,
       "license": "GPL-3.0",
       "icon": "assets/icons/dalibre.webp",
       "shot": "assets/shots/dalibre.webp"
@@ -4845,7 +4845,7 @@
       "added": "2026-11-06T04:56:38Z",
       "score": 93.4,
       "likes": 10,
-      "stars": 1083,
+      "stars": 1085,
       "license": "Apache-2.0",
       "icon": "assets/icons/denova.webp",
       "shot": "assets/shots/denova.webp"
@@ -5061,7 +5061,7 @@
       "added": "2026-11-14T02:29:31Z",
       "score": 89.1,
       "likes": 2,
-      "stars": 983,
+      "stars": 984,
       "license": "Apache-2.0",
       "icon": "assets/icons/dimina-desktop.webp",
       "shot": "assets/shots/dimina-desktop.webp"
@@ -5482,7 +5482,7 @@
         "ko": "dsh-trading의 데스크톱 버전으로, 웹 프런트엔드를 MyGo로 감쌌습니다. 암호화폐, 미국 주식, 중국 A주, 홍콩 주식, 중국 상품 선물을 다루는 AI 트레이딩 터미널이며, 같은 터미널을 dsh CLI로 브라우저에서도 실행할 수 있습니다. 차트 옆의 AI 에이전트가 종목을 조사하고 매매 계획을 세우고 위험을 검토하며, 주문은 기본적으로 모의 실행이고 실거래를 켠 뒤 한 건씩 직접 승인해야 실제로 나갑니다."
       },
       "added": "2026-11-06T12:56:26Z",
-      "score": 74.8,
+      "score": 74.5,
       "likes": 1,
       "stars": 389,
       "license": "NOASSERTION",
@@ -5556,9 +5556,9 @@
         "ko": "Go와 duckdb-go로 작성하고 MyGo의 GPU 렌더링 네이티브 UI로 그린 macOS·Windows·Linux용 DuckDB SQL 클라이언트입니다. 여러 탭에서 SQL 자동 완성으로 쿼리를 작성하고, 연결한 데이터베이스의 스키마, 테이블, 열을 둘러보며, 오래 걸리는 쿼리를 취소할 수 있습니다. 결과는 그리드나 JSON 보기로 확인하고 CSV, JSON, NDJSON으로 내보내며, DuckDB 확장은 앱에서 바로 설치합니다."
       },
       "added": "2026-12-05T09:46:23Z",
-      "score": 53.3,
+      "score": 55.6,
       "likes": 1,
-      "stars": 11,
+      "stars": 15,
       "license": "MIT",
       "icon": "assets/icons/duckcat.webp",
       "shot": "assets/shots/duckcat.webp"
@@ -5878,7 +5878,7 @@
       "added": "2026-11-27T02:31:44Z",
       "score": 65.6,
       "likes": 2,
-      "stars": 51,
+      "stars": 52,
       "license": "GPL-3.0",
       "icon": "assets/icons/echo-music-desktop.webp",
       "shot": "assets/shots/echo-music-desktop.webp"
@@ -6229,9 +6229,9 @@
         "ko": "FinalShell의 레이아웃을 따르고 세션 탭을 세로로 늘어놓은 macOS·Windows·Linux용 SSH·SFTP 클라이언트입니다. MyGo의 네이티브 UI로 그리고 터미널은 Ghostty의 엔진을 써서 Java 런타임이 필요 없습니다. Linux 서버를 모니터링하고, 원격 파일을 그 자리에서 편집하며, 프록시와 점프 호스트를 거쳐 접속하고 포트를 포워딩합니다. FinalShell, Xshell 등에서 연결을 가져올 수 있고 비밀번호는 시스템 키체인에 저장합니다."
       },
       "added": "2026-11-09T02:30:16Z",
-      "score": 80.5,
+      "score": 80.6,
       "likes": 4,
-      "stars": 858,
+      "stars": 861,
       "license": "NOASSERTION",
       "icon": "assets/icons/finallyshell.webp",
       "shot": "assets/shots/finallyshell.webp"
@@ -6797,9 +6797,9 @@
         "ko": "fx 코딩 에이전트를 위한 커뮤니티 데스크톱 클라이언트로, macOS 13 이상과 Linux에서 동작하며 MyGo의 네이티브 UI로 그렸습니다. Vercel Labs의 공식 릴리스는 아닙니다. ACP로 fx에 연결해 대화, 도구 출력, 권한 요청을 네이티브로 보여 주고, 저장된 세션을 검색해 이어서 작업할 수 있습니다. 사이드 패널에서는 워크스페이스 파일과 실시간 git 변경 사항을 보고 바로 커밋할 수 있습니다."
       },
       "added": "2026-11-06T03:34:18Z",
-      "score": 54.3,
+      "score": 56.8,
       "likes": 0,
-      "stars": 1,
+      "stars": 2,
       "license": "MIT",
       "icon": "assets/icons/fx-desktop.webp",
       "shot": "assets/shots/fx-desktop.webp"
@@ -7154,9 +7154,9 @@
         "ko": "시스템 트레이에 상주하는 macOS·Windows용 선택 텍스트 번역 도구로, MyGo의 네이티브 UI로 그려 WebView가 없습니다. 선택하거나 입력한 텍스트와 클립보드 텍스트를 번역하고, 스크린샷과 이미지 속 글자도 로컬에서 인식해 번역합니다. 내장 Google·Bing부터 DeepL, AI 모델, 로컬 Ollama까지 여러 서비스에 동시에 요청하며, 결과는 작은 플로팅 창에 서비스별로 보여 줍니다."
       },
       "added": "2026-11-12T08:07:41Z",
-      "score": 48.3,
+      "score": 48.7,
       "likes": 0,
-      "stars": 10,
+      "stars": 11,
       "license": "Apache-2.0",
       "icon": "assets/icons/glide.webp",
       "shot": "assets/shots/glide.webp"
@@ -7336,8 +7336,8 @@
         "ko": "일상적인 개발을 위한 코드 편집기로, Go로 작성하고 MyGo의 네이티브 UI로 그렸으며 WebView를 쓰지 않습니다. 폴더나 여러 루트의 작업 공간을 열고, 분할 편집과 프로젝트 전체 검색·바꾸기, 언어 서버를 통한 자동 완성과 진단을 지원합니다. Git 스테이징, 커밋, 병합 충돌 해결을 하고 터미널을 여러 개 열 수 있습니다. macOS용과 Windows용이 있고 Linux용은 미리보기입니다."
       },
       "added": "2026-12-03T02:41:16Z",
-      "score": 56.5,
-      "likes": 5,
+      "score": 57.1,
+      "likes": 6,
       "stars": 5,
       "license": "GPL-3.0",
       "icon": "assets/icons/gode.webp",
@@ -7484,9 +7484,9 @@
         "ko": "macOS, Windows, Linux용 오픈소스 AI 네이티브 이메일 클라이언트. 모든 IMAP/SMTP 계정에서 동작하며, 어시스턴트가 선택한 모델로 메일을 읽고 요약하고 번역하고 초안을 씁니다. skills, 플러그인, MCP 서버로 확장할 수 있습니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 87.5,
-      "likes": 10,
-      "stars": 218,
+      "score": 87.9,
+      "likes": 11,
+      "stars": 219,
       "license": "Apache-2.0",
       "icon": "assets/icons/godwit.webp",
       "shot": "assets/shots/godwit.webp"
@@ -7737,7 +7737,7 @@
         "ko": "macOS·Windows·Linux용 YouTube Music 클라이언트로, 인터페이스 전체를 MyGo의 네이티브 UI로 GPU에서 그리며 최대 120Hz, 실행 파일은 약 20MB입니다. 오디오는 숨겨진 웹 뷰 안의 YouTube Music 공식 웹 플레이어가 재생하므로 Google 계정, Premium 음질, 재생 기록과 추천이 웹과 똑같이 동작합니다. 싱크 가사가 있는 전체 창 Now Playing, 데스크톱 가사, 미니 플레이어, 10밴드 이퀄라이저, 곡과 뮤직비디오 전환, 재생목록 관리, Discord 상태를 지원합니다."
       },
       "added": "2026-12-06T04:46:28Z",
-      "score": 53.6,
+      "score": 54.5,
       "likes": 0,
       "stars": 17,
       "license": "MIT",
@@ -7992,7 +7992,7 @@
         "ko": "macOS, Windows, Linux용 터미널로, 화면은 MyGo의 네이티브 GPU UI로 순수 Go만으로 그리고 터미널 엔진은 Ghostty의 libghostty-vt를 씁니다. 셸은 로컬 세션 서버에서 실행되므로 Gosthy를 종료해도 셸과 백그라운드 작업이 계속 돌아가고, 다시 열면 탭과 분할 레이아웃이 복원됩니다. 각 창에서 실행 중인 도구와 AI 코딩 에이전트를 아이콘으로 보여 주며, Ghostty와 iTerm2 색상 테마를 가져올 수 있습니다."
       },
       "added": "2026-12-05T02:31:05Z",
-      "score": 56.8,
+      "score": 57.3,
       "likes": 4,
       "stars": 4,
       "license": "MIT",
@@ -8243,9 +8243,9 @@
         "ko": "역할이 다른 AI 비서들을 한 작업 공간에 모은 데스크톱 앱입니다. 비서마다 모델, 지시문, 폴더, 승인 권한을 정할 수 있고, 작업을 맡기거나 작업 요청을 검토하거나 채널에서 @로 답할 비서를 지정할 수 있습니다. 설치된 Grok Build, Claude Code, Codex, Gemini CLI나 OpenAI 호환 API로 동작하며 작업 공간은 내 컴퓨터에 저장됩니다. MyGo의 웹 프런트엔드로 만들었고 UI는 React입니다."
       },
       "added": "2026-11-26T02:31:39Z",
-      "score": 54.2,
+      "score": 54.3,
       "likes": 1,
-      "stars": 81,
+      "stars": 82,
       "license": "Apache-2.0",
       "icon": "assets/icons/grox.webp",
       "shot": "assets/shots/grox.webp"
@@ -8714,7 +8714,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 73.4,
       "likes": 1,
-      "stars": 51,
+      "stars": 52,
       "license": "MIT",
       "icon": "assets/icons/hearth.webp",
       "shot": "assets/shots/hearth.webp"
@@ -8785,7 +8785,7 @@
         "ko": "MyGo의 네이티브 UI로 그린 Herdr Relay의 Windows·macOS 데스크톱 클라이언트이며, Relay 본체와 Android 앱 Herdr Pocket은 다른 방식으로 만들어집니다. 왼쪽에서 컴퓨터, 프로젝트, Agent를 고르고, 가운데에서 대화와 대화형 터미널을 전환하며, 오른쪽에서 워크스페이스 파일을 둘러보고 내려받습니다. 현재 0.1.0 개발 미리보기로, 정식 설치 파일은 아직 없습니다."
       },
       "added": "2026-11-08T02:29:20Z",
-      "score": 55.0,
+      "score": 55.3,
       "likes": 0,
       "stars": 7,
       "license": "NOASSERTION",
@@ -9039,9 +9039,9 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 코드 에디터로, WebView를 쓰지 않습니다. 분할 편집과 다양한 문자 인코딩을 지원하고, Go, TypeScript, Python, Rust, C/C++용으로 미리 설정된 LSP 클라이언트, 커밋 그래프와 diff 뷰어가 있는 Git 패널, 네이티브 Markdown 미리보기, 통합 터미널을 갖췄습니다. 테마 17종이 들어 있고 VS Code 색 테마도 가져올 수 있습니다."
       },
       "added": "2026-12-02T07:41:47Z",
-      "score": 68.7,
+      "score": 69.2,
       "likes": 1,
-      "stars": 194,
+      "stars": 196,
       "license": "AGPL-3.0",
       "icon": "assets/icons/huncrow.webp",
       "shot": "assets/shots/huncrow.webp"
@@ -9258,7 +9258,7 @@
       "added": "2026-11-29T02:31:48Z",
       "score": 83.4,
       "likes": 2,
-      "stars": 360,
+      "stars": 365,
       "license": "AGPL-3.0",
       "icon": "assets/icons/incipit.webp",
       "shot": "assets/shots/incipit.webp"
@@ -9574,7 +9574,7 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows용 Joplin 클라이언트입니다. Electron도 내장 브라우저도 없이 메모리를 약 120MB 사용합니다. 기존 Joplin 라이브러리를 그대로 열거나 Dropbox, Joplin Server, S3, 로컬 폴더와 종단간 암호화로 동기화하며, Markdown은 미리보기를 옆에 두고 쓰고, 라이브러리 전체를 Joplin의 JEX 아카이브로 내보내고 가져올 수 있습니다."
       },
       "added": "2026-11-04T09:06:47Z",
-      "score": 58.2,
+      "score": 58.5,
       "likes": 1,
       "stars": 5,
       "license": "AGPL-3.0",
@@ -9682,7 +9682,7 @@
         "ko": "macOS 13 이상의 Apple Silicon Mac에서 쓰는 터미널 코딩 에이전트용 작업 공간으로, MyGo의 네이티브 UI로 그리고 터미널은 Ghostty가 GPU로 렌더링하며 웹 뷰는 없습니다. 이미 설치된 Claude Code, Codex, Pi CLI를 여러 프로젝트에서 동시에 실행하고, 모든 에이전트를 대기, 작업 중, 유휴 상태로 보여 주며, 지난 세션을 읽고 이어 가거나 브랜치 diff로 에이전트의 작업을 검토할 수 있습니다."
       },
       "added": "2026-11-05T04:00:52Z",
-      "score": 40.1,
+      "score": 41.2,
       "likes": 0,
       "stars": 2,
       "license": null,
@@ -9754,9 +9754,9 @@
         "ko": "红果短剧의 비공식 macOS 클라이언트로, 광고가 없고 화면은 MyGo의 네이티브 UI로 그리며 WebView는 동영상 재생에만 씁니다. 추천, 랭킹, 인기 검색어를 둘러보고, 회차마다 본 위치를 기억해 다음 회차와 다음 시즌으로 자동으로 이어 재생하며, 즐겨찾기와 시청 기록은 Mac에만 저장합니다. 红果 계정 로그인이 필요한 회차는 볼 수 없습니다."
       },
       "added": "2026-11-08T02:29:20Z",
-      "score": 70.0,
+      "score": 70.4,
       "likes": 3,
-      "stars": 10,
+      "stars": 11,
       "license": "MIT",
       "icon": "assets/icons/kaixinguo.webp",
       "shot": "assets/shots/kaixinguo.webp"
@@ -9933,7 +9933,7 @@
       "added": "2026-11-04T02:24:49Z",
       "score": 94.1,
       "likes": 10,
-      "stars": 1516,
+      "stars": 1518,
       "license": "MIT",
       "icon": "assets/icons/kero.webp",
       "shot": "assets/shots/kero.webp"
@@ -10074,7 +10074,7 @@
       "added": "2026-11-10T14:19:48Z",
       "score": 87.3,
       "likes": 3,
-      "stars": 3257,
+      "stars": 3256,
       "license": "Apache-2.0",
       "icon": "assets/icons/kite.webp",
       "shot": "assets/shots/kite.webp"
@@ -10252,9 +10252,9 @@
         "ko": "QQ 캡처를 본떠 만든 Windows 10/11용 스크린샷 도구로, Go와 MyGo의 네이티브 UI로 Direct3D 11에서 그리며 WebView도 Electron도 쓰지 않습니다. 약 13MB 단일 파일로 트레이에 상주합니다. Ctrl+Shift+A로 모든 모니터 화면을 멈춘 뒤 그 자리에서 영역 선택, 주석, 모자이크, 측정을 할 수 있고, 자동 스크롤을 지원하는 스크롤 캡처와 이미지를 바탕화면 맨 위에 고정하는 기능도 있습니다."
       },
       "added": "2026-11-27T02:31:44Z",
-      "score": 69.5,
-      "likes": 2,
-      "stars": 52,
+      "score": 70.7,
+      "likes": 3,
+      "stars": 53,
       "license": "MIT",
       "icon": "assets/icons/koma.webp",
       "shot": "assets/shots/koma.webp"
@@ -10399,7 +10399,7 @@
       "added": "2026-11-05T00:46:09Z",
       "score": 56.9,
       "likes": 0,
-      "stars": 302,
+      "stars": 301,
       "license": "AGPL-3.0",
       "icon": "assets/icons/kumo.webp",
       "shot": "assets/shots/kumo.webp"
@@ -10648,9 +10648,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 macOS·Windows용 데스크톱 프록시 클라이언트로, Mihomo(Clash.Meta) 코어를 사용합니다. 시스템 프록시(전역 또는 PAC)와 TUN 모드를 따로 켜고 끌 수 있고, 구독 가져오기와 자동 업데이트, 적중 횟수를 보여 주는 사용자 규칙, 연결 보기, 트래픽 통계, 유출 검사를 제공합니다. Windows 버전은 아직 실제 Windows에서 실행해 보지 않았습니다."
       },
       "added": "2026-11-13T02:27:52Z",
-      "score": 66.6,
+      "score": 67.1,
       "likes": 1,
-      "stars": 7,
+      "stars": 8,
       "license": "MIT",
       "icon": "assets/icons/lanflow.webp",
       "shot": "assets/shots/lanflow.webp"
@@ -10792,9 +10792,9 @@
         "ko": "macOS, Windows, Linux용 Git 클라이언트로, Lazygit의 Git 명령 계층 위에 MyGo의 네이티브 UI로 그렸습니다. 줄 단위로 스테이징하고, 커밋 그래프와 파일 기록을 보며 커밋을 일괄 수정하며, 충돌은 Base, Current, Incoming, Result 네 칸 화면에서 해결합니다. 코드 편집기, 검색, 터미널, 원격 Linux 호스트의 SSH 워크스페이스도 저장소 탭 옆에서 쓸 수 있습니다."
       },
       "added": "2026-11-26T02:31:39Z",
-      "score": 72.6,
+      "score": 72.8,
       "likes": 0,
-      "stars": 57,
+      "stars": 59,
       "license": "MIT",
       "icon": "assets/icons/lazygitgo.webp",
       "shot": "assets/shots/lazygitgo.webp"
@@ -11006,7 +11006,7 @@
       "added": "2026-11-05T15:55:15Z",
       "score": 43.4,
       "likes": 7,
-      "stars": 239,
+      "stars": 237,
       "license": "AGPL-3.0",
       "icon": "assets/icons/lilt.webp",
       "shot": "assets/shots/lilt.webp"
@@ -11254,9 +11254,9 @@
         "ko": "오픈소스 Markdown 편집기 겸 리더. macOS용이며 Windows는 베타입니다. 입력하는 대로 서식이 적용되고, 완성된 문서는 옆에 두거나 따로 읽을 수 있으며, 파일은 순수 .md로 유지되고, 11가지 테마가 하루의 시간이나 계절을 따라 바뀝니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 69.9,
+      "score": 70.1,
       "likes": 2,
-      "stars": 23,
+      "stars": 24,
       "license": "MIT",
       "icon": "assets/icons/liubai.webp",
       "shot": "assets/shots/liubai.webp"
@@ -11936,7 +11936,7 @@
         "ko": "공식 osu!lazer와 DeltaLazer, Ez2Lazer, g0v0 같은 포크를 한 컴퓨터에서 쓰기 위한 데스크톱 도구입니다. 비트맵, 스킨, 점수, 설정을 로컬 허브와 하나의 파일 저장소에 모은 뒤 원하는 항목을 파일 링크로 어느 포크에든 배포하며, 쓰기 전에 대상 스키마에 맞게 데이터를 바꾸고 client.realm을 백업합니다. UI는 TypeScript와 Vite로 만든 MyGo 웹 프런트엔드이며 Windows, macOS, Linux용이 있습니다."
       },
       "added": "2026-11-05T14:23:33Z",
-      "score": 53.6,
+      "score": 54.0,
       "likes": 0,
       "stars": 0,
       "license": "MIT",
@@ -12153,9 +12153,9 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Markdown 편집기로, Electron도 WebView도 JavaScript 계층도 없습니다. Markdown 파일이나 폴더를 열어 계정 없이 쓸 수 있고, 소스 편집과 실시간 미리보기 편집, 읽기 보기, 개요, 찾기와 바꾸기, 문서 탭, 집중 모드, 12가지 글쓰기 테마를 갖췄습니다. 저장은 직접 해야 하며, 초안은 별도의 로컬 복구 사본으로 보관됩니다."
       },
       "added": "2026-11-14T02:29:31Z",
-      "score": 56.0,
+      "score": 58.1,
       "likes": 0,
-      "stars": 14,
+      "stars": 19,
       "license": "MIT",
       "icon": "assets/icons/markgo.webp",
       "shot": "assets/shots/markgo.webp"
@@ -12264,7 +12264,7 @@
       "added": "2026-11-05T00:45:32Z",
       "score": 95.3,
       "likes": 20,
-      "stars": 747,
+      "stars": 748,
       "license": "MIT",
       "icon": "assets/icons/mayoi.webp",
       "shot": "assets/shots/mayoi.webp"
@@ -12467,7 +12467,7 @@
       "added": "2026-11-04T02:24:49Z",
       "score": 88.1,
       "likes": 6,
-      "stars": 374,
+      "stars": 375,
       "license": "GPL-3.0",
       "icon": "assets/icons/meiro.webp",
       "shot": "assets/shots/meiro.webp"
@@ -13036,7 +13036,7 @@
         "ko": "MyGo의 네이티브 UI로 만든 Windows용 AirPlay 수신기로, PC를 iPhone·iPad의 무선 외부 디스플레이로 바꿉니다. 영상은 FFmpeg D3D11VA로 하드웨어 디코딩하고 AAC-ELD 오디오는 지연을 조절할 수 있습니다. ADB와 내장 scrcpy server로 Android 기기를 미러링하고 조작할 수도 있으며, 관리자 권한이 필요 없는 설치판과 포터블판을 제공합니다."
       },
       "added": "2026-12-06T02:31:23Z",
-      "score": 53.9,
+      "score": 54.2,
       "likes": 0,
       "stars": 1,
       "license": "GPL-3.0",
@@ -13075,7 +13075,7 @@
       "added": "2026-11-04T02:24:49Z",
       "score": 89.9,
       "likes": 7,
-      "stars": 498,
+      "stars": 500,
       "license": "GPL-3.0",
       "icon": "assets/icons/mixmusic.webp",
       "shot": "assets/shots/mixmusic.webp"
@@ -13184,9 +13184,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 macOS·Linux용 텍스트 편집기로, macOS에서는 Metal, Linux에서는 GTK 3를 쓰며 웹 뷰가 없습니다. 데이터베이스나 계정 없이 평범한 폴더를 그대로 엽니다. 탭을 여러 창으로 나눠 파일을 편집하고 Markdown, 이미지, PDF를 미리 보거나, 앱을 종료해도 유지되는 터미널을 실행할 수 있습니다. Git 차이를 보여 주고 SSH 호스트의 폴더도 그 자리에서 편집합니다."
       },
       "added": "2026-11-08T09:59:58Z",
-      "score": 80.8,
+      "score": 80.9,
       "likes": 20,
-      "stars": 83,
+      "stars": 84,
       "license": "MIT",
       "icon": "assets/icons/mojian.webp",
       "shot": "assets/shots/mojian.webp"
@@ -14004,7 +14004,7 @@
         "ko": "MyGo의 네이티브 UI로 그린 mihomo 데스크톱 프록시 클라이언트로, 코어를 앱에 내장해 Electron도 WebView도 쓰지 않습니다. 구독이나 로컬 mihomo YAML을 불러와 노드를 전환하고 지연을 측정하며, 규칙·글로벌·직접 모드, TUN, PAC를 지원하는 시스템 프록시를 제공합니다. Windows에서 개발하고 실제로 테스트하며, macOS와 Linux 빌드는 거의 검증되지 않았습니다."
       },
       "added": "2026-12-03T02:41:16Z",
-      "score": 51.1,
+      "score": 51.8,
       "likes": 0,
       "stars": 3,
       "license": "GPL-3.0",
@@ -14114,9 +14114,9 @@
         "ko": "macOS(Apple Silicon)와 Windows 10/11용 비공식 Douyin·Hongguo 숏드라마 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그렸으며 Electron도 Android 에뮬레이터도 쓰지 않습니다. 한 창에서 Douyin 영상, 라이브, 댓글과 Hongguo의 무료 숏드라마를 오가며, 둘 다 로그인 없이 볼 수 있습니다. 영상은 시스템 하드웨어 디코더로 재생해 FFmpeg를 설치할 필요가 없습니다."
       },
       "added": "2026-11-26T02:31:39Z",
-      "score": 93.4,
-      "likes": 8,
-      "stars": 3115,
+      "score": 93.8,
+      "likes": 9,
+      "stars": 3357,
       "license": "Apache-2.0",
       "icon": "assets/icons/mydouyin.webp",
       "shot": "assets/shots/mydouyin.webp"
@@ -14185,9 +14185,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 git 클라이언트로, 웹 뷰가 없고 코딩 에이전트가 저장소를 고치는 동안 화면이 바로 갱신됩니다. JetBrains 스타일의 커밋 그래프와 히스토리에 VS Code 스타일의 스테이징을 더해 한 줄 단위로 스테이징하고, diff에서 파일을 바로 고치고, 3단 화면에서 충돌을 해결하며, SSH나 WSL의 저장소도 열 수 있습니다. macOS(Apple 실리콘), Windows, Linux에서 실행됩니다."
       },
       "added": "2026-11-05T00:53:16Z",
-      "score": 81.2,
+      "score": 81.3,
       "likes": 6,
-      "stars": 75,
+      "stars": 76,
       "license": "MIT",
       "icon": "assets/icons/mygit.webp",
       "shot": "assets/shots/mygit.webp"
@@ -14400,9 +14400,9 @@
         "ko": "Go와 MyGo로 만든 WebView 없는 네이티브 데스크톱 음악 플레이어입니다. 태그, 커버, 가사가 있는 로컬 MP3·FLAC·Ogg·WAV·AAC 파일을 재생하고 재생 목록, 검색, 대기열, 페이드, 음량 정규화, 팟캐스트 자막을 제공합니다. 플러그인으로 macOS·Windows·Linux에서 계정, 카탈로그, 스테이션 등의 서비스를 추가할 수 있습니다."
       },
       "added": "2026-11-08T23:53:54Z",
-      "score": 86.6,
-      "likes": 38,
-      "stars": 1693,
+      "score": 86.7,
+      "likes": 39,
+      "stars": 1706,
       "license": "AGPL-3.0",
       "icon": "assets/icons/mygo-music.webp",
       "shot": "assets/shots/mygo-music.webp"
@@ -14902,9 +14902,9 @@
         "ko": "Mypack은 웹사이트나 로컬 HTML 프로젝트를 고유한 아이콘과 로그인 상태를 가진 독립된 데스크톱 앱으로 만들며, 앱은 시스템 WebView로 실행됩니다. 컴파일 없이 미리 빌드된 작은 런타임에 설정을 써 넣어 몇 초 만에 빌드하고, 라이브러리에서 앱을 업데이트, 복구, 제거할 수 있습니다. 빌더는 MyGo의 네이티브 UI로 그렸습니다. 주 플랫폼은 macOS이고 Linux와 Windows는 아직 테스트 중입니다."
       },
       "added": "2026-11-12T10:11:59Z",
-      "score": 70.9,
+      "score": 71.5,
       "likes": 2,
-      "stars": 107,
+      "stars": 109,
       "license": "Apache-2.0",
       "icon": "assets/icons/mypack.webp",
       "shot": "assets/shots/mypack.webp"
@@ -15043,9 +15043,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows·Apple 실리콘 Mac용 비공식 Spotify 플레이어입니다. 무료 계정으로도 곡 전체를 재생하고, 뮤직비디오, 스크립트가 있는 팟캐스트, 넷이즈 클라우드 뮤직과 LRCLIB에서 보충하는 싱크 가사, 실험적인 Spotify Connect를 지원합니다. 웹 플레이어의 비공개 API를 쓰기 때문에 언제든 작동하지 않을 수 있고 Spotify 이용약관에 어긋날 수도 있습니다."
       },
       "added": "2026-11-05T01:50:45Z",
-      "score": 90.4,
+      "score": 90.5,
       "likes": 10,
-      "stars": 429,
+      "stars": 431,
       "license": "AGPL-3.0",
       "icon": "assets/icons/myspotify.webp",
       "shot": "assets/shots/myspotify.webp"
@@ -15403,8 +15403,8 @@
         "ko": "아이와 프로그래머를 위한 그림 앱으로, 코드를 써서 그림을 그립니다. 데스크톱 버전은 MyGo의 네이티브 UI로 그렸으며, 명령줄 도구로도 제공되어 .xgo나 .md 소스 파일을 PNG 이미지나 HTML 페이지로 만들어 줍니다."
       },
       "added": "2026-11-05T02:29:36Z",
-      "score": 64.2,
-      "likes": 8,
+      "score": 64.6,
+      "likes": 9,
       "stars": 11,
       "license": "MIT",
       "icon": "assets/icons/ndor.webp",
@@ -15976,8 +15976,8 @@
         "ko": "블록 편집기, 중첩 페이지, 데이터베이스, 백링크, 그래프 뷰를 갖춘 노트 앱입니다. React로 만든 화면을 시스템 웹뷰에 띄우고, 바깥은 MyGo로 Go로 작성했습니다. 노트는 JSON 파일과 원본 그대로의 첨부 파일로 이루어진 폴더인 보관소에 저장되며, WebDAV 폴더나 SMB 공유와 동기화할 수 있고 양쪽에서 고친 페이지는 문단 단위로 병합됩니다. 검색과 Markdown 내보내기는 아직 없습니다."
       },
       "added": "2026-11-11T02:28:27Z",
-      "score": 70.5,
-      "likes": 1,
+      "score": 72.1,
+      "likes": 2,
       "stars": 20,
       "license": "AGPL-3.0",
       "icon": "assets/icons/notes.webp",
@@ -16435,7 +16435,7 @@
         "ko": "MyGo로 만들고 WebView2 위에서 동작하는 Windows용 자막 작업 도구입니다. Qwen3-ASR나 sherpa-onnx 모델로 음성을 내 컴퓨터에서 인식하고, 직접 설정한 AI 서비스로 번역하며, 원본 자막, 최적화 자막, 번역문을 각각 별도 트랙으로 유지합니다. SRT, VTT, ASS, SSA를 가져와 자막으로 내보내거나 영상에 입힐 수 있고, 로컬 인식과 편집, 내보내기에는 클라우드 계정이 필요 없습니다."
       },
       "added": "2026-12-06T02:31:23Z",
-      "score": 56.6,
+      "score": 57.0,
       "likes": 0,
       "stars": 1,
       "license": "AGPL-3.0",
@@ -17082,9 +17082,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows 화면 녹화 앱으로, 웹 뷰가 없습니다. sherpa-onnx로 오프라인 전사를 하며 녹화 중 자막을 실시간으로 보여 주고, 온라인 서비스로 번역하고 원격 모델로 AI 요약을 만들며, 모든 내용을 로컬 SQLite 라이브러리에 저장합니다. FFmpeg 설치가 필요하며, 패키징, 창 내 재생, 다른 플랫폼 지원은 아직 로드맵에 있습니다."
       },
       "added": "2026-11-05T11:28:55Z",
-      "score": 31.0,
+      "score": 39.7,
       "likes": 0,
-      "stars": 0,
+      "stars": 3,
       "license": null,
       "icon": "assets/icons/ottr.webp",
       "shot": "assets/shots/ottr.webp"
@@ -17336,9 +17336,9 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS 13 이상용 git diff 뷰어입니다. 커밋하지 않은 변경, 브랜치 비교, 각 커밋을 diff 묶음으로 통합 또는 나란히 보여 주며, 이미지와 Markdown 미리보기, Go·TypeScript·Kotlin 정의 찾기를 지원합니다. Codex CLI에 로그인하면 변경 사항을 설명하고 리뷰하며, 커밋 메시지를 써서 커밋과 푸시까지 합니다."
       },
       "added": "2026-11-05T00:50:43Z",
-      "score": 74.5,
+      "score": 74.6,
       "likes": 0,
-      "stars": 95,
+      "stars": 96,
       "license": "MIT",
       "icon": "assets/icons/peek.webp",
       "shot": "assets/shots/peek.webp"
@@ -17516,7 +17516,7 @@
         "ko": "Apple Silicon Mac용 비공식 런처로, MyGo의 네이티브 UI로 그렸습니다. 내장 FineWine 실행 환경으로 명일방주와 명일방주: 엔드필드의 중국 서버 공식 Windows 클라이언트를 실행합니다. 게임 전체 패키지를 이어받기와 검증을 거쳐 내려받고, 게임 업데이트를 확인해 설치합니다. macOS 15 이상과 Rosetta 2가 필요합니다."
       },
       "added": "2026-11-05T04:16:52Z",
-      "score": 60.1,
+      "score": 60.6,
       "likes": 2,
       "stars": 10,
       "license": "GPL-3.0",
@@ -17554,7 +17554,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 87.6,
       "likes": 1,
-      "stars": 3280,
+      "stars": 3323,
       "license": "Apache-2.0",
       "icon": "assets/icons/pinky.webp",
       "shot": "assets/shots/pinky.webp"
@@ -17659,7 +17659,7 @@
         "ko": "pi 코딩 에이전트를 위한 데스크톱 클라이언트로, MyGo 위에 React 웹 프런트엔드로 만들었습니다. 설치된 pi를 RPC로 실행하므로 기존 모델, 자격 증명, 세션, 확장 기능을 그대로 쓰며, pi 자체는 따로 설치해야 합니다. 도구 카드와 Git 변경 사항을 보여 주는 스트리밍 채팅에 승인, 읽기 전용 플랜 모드, MCP 설정, 워크트리 관리가 더해집니다. 실제 실행 테스트는 아직 macOS arm64에서만 이루어졌습니다."
       },
       "added": "2026-12-05T02:31:05Z",
-      "score": 51.7,
+      "score": 52.2,
       "likes": 0,
       "stars": 2,
       "license": "MIT",
@@ -18259,7 +18259,7 @@
       "added": "2026-11-18T02:31:35Z",
       "score": 72.5,
       "likes": 0,
-      "stars": 76,
+      "stars": 77,
       "license": "Apache-2.0",
       "icon": "assets/icons/progen-desktop.webp",
       "shot": "assets/shots/progen-desktop.webp"
@@ -18397,9 +18397,9 @@
         "ko": "Biu를 바탕으로 Go로 다시 만들고 MyGo의 네이티브 UI로 그린 macOS·Windows용 음악 플레이어로, WebView를 쓰지 않습니다. Bilibili 음악을 재생하며 QR 코드로 로그인하면 Hi-Res 무손실 등 온라인 음질을 고를 수 있고, 로컬 FLAC, MP3, WAV, AIFF, AAC, M4A, OGG Vorbis 파일도 재생합니다. 재생 대기열, 가사, 미니 플레이어, 시스템 미디어 컨트롤을 지원합니다."
       },
       "added": "2026-11-04T11:57:14Z",
-      "score": 52.5,
+      "score": 53.5,
       "likes": 1,
-      "stars": 3,
+      "stars": 4,
       "license": "NOASSERTION",
       "icon": "assets/icons/pudmusic.webp",
       "shot": "assets/shots/pudmusic.webp"
@@ -18970,9 +18970,9 @@
         "ko": "Rakko는 macOS와 Windows 화면 상단에 파일 트레이, 클립보드 기록, 검색, 음악 및 유용한 도구를 모아 둔 네이티브 앱입니다."
       },
       "added": "2026-11-17T08:17:58Z",
-      "score": 78.3,
+      "score": 78.6,
       "likes": 0,
-      "stars": 212,
+      "stars": 228,
       "license": "Apache-2.0",
       "icon": "assets/icons/rakko.webp",
       "shot": "assets/shots/rakko.webp"
@@ -19581,7 +19581,7 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 비공식 Apple Music 클라이언트입니다. 보관함을 둘러보고 검색하고 재생하며, 가사는 단어 단위로 따라가고 기본은 256kbps AAC입니다. wrapper-manager를 배포하면 최대 24비트/192kHz 무손실과 Dolby Atmos도 재생합니다. 웹 플레이어의 비공개 API를 쓰므로 Apple이 언제든 바꿀 수 있습니다."
       },
       "added": "2026-11-12T02:29:58Z",
-      "score": 66.3,
+      "score": 66.6,
       "likes": 1,
       "stars": 7,
       "license": "AGPL-3.0",
@@ -19797,7 +19797,7 @@
       "added": "2026-11-15T02:30:04Z",
       "score": 90.0,
       "likes": 6,
-      "stars": 573,
+      "stars": 575,
       "license": "Apache-2.0",
       "icon": "assets/icons/sailry.webp",
       "shot": "assets/shots/sailry.webp"
@@ -20044,9 +20044,9 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 대시보드로, Electron을 쓰지 않습니다. 각 카드는 JavaScript 모듈이나 .bar XML 컴포넌트이며 홈 화면, 메뉴 막대 패널, 데스크톱 플로팅 바에 표시됩니다. 스크립트는 주기적으로 가져온 데이터 소스와 Claude Code 같은 AI 사용량을 읽고, 내장 MCP 서버로 AI 어시스턴트가 컴포넌트를 작성하고 검사할 수 있습니다."
       },
       "added": "2026-12-04T02:32:47Z",
-      "score": 56.7,
+      "score": 62.3,
       "likes": 0,
-      "stars": 2,
+      "stars": 10,
       "license": "MIT",
       "icon": "assets/icons/scriptboard.webp",
       "shot": "assets/shots/scriptboard.webp"
@@ -20826,8 +20826,8 @@
         "zh-CN": "基于 MyGo 原生界面开发的独立定制版播放器，支持 Windows 与 macOS。新增 6 大个人音乐云盘直连（OneDrive、Google Drive、百度网盘、夸克网盘、115 网盘、WebDAV），支持可视化选目录、边播边缓存与自动点亮歌单灰歌；内置多源双语逐字歌词（网易云、QQ 音乐、LRCLIB）、自由拖动跨屏灵动岛与锁定悬停解锁、Apple Music 风格 GPU 流光背景、iOS 风格液态玻璃控件、统一专辑封面与歌单简繁吸顶搜索。"
       },
       "added": "2026-11-21T12:53:00Z",
-      "score": 69.2,
-      "likes": 2,
+      "score": 70.3,
+      "likes": 3,
       "stars": 9,
       "license": "AGPL-3.0",
       "icon": "assets/icons/sonora.webp",
@@ -20861,9 +20861,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows 10/11용 번역기입니다. 클립보드를 건드리지 않고 선택한 텍스트를 읽거나, 화면 영역을 기기에서 오프라인 OCR로 인식하거나, 패널에 입력한 텍스트를 번역하며, Google Translate, DeepL, OpenAI 호환 모델 등 여러 서비스의 결과를 스트리밍으로 나란히 보여 줍니다. API 키는 Windows 자격 증명 관리자에 저장됩니다."
       },
       "added": "2026-11-14T02:29:31Z",
-      "score": 74.8,
+      "score": 75.8,
       "likes": 1,
-      "stars": 51,
+      "stars": 65,
       "license": "GPL-3.0",
       "icon": "assets/icons/sotto.webp",
       "shot": "assets/shots/sotto.webp"
@@ -21152,7 +21152,7 @@
       "added": "2026-11-04T14:38:05Z",
       "score": 90.1,
       "likes": 10,
-      "stars": 393,
+      "stars": 395,
       "license": "AGPL-3.0",
       "icon": "assets/icons/sshyard.webp",
       "shot": "assets/shots/sshyard.webp"
@@ -21219,9 +21219,9 @@
         "ko": "macOS 스테이지 매니저를 본뜬 Windows 10/11용 창 관리 도구로, MyGo의 네이티브 UI로 그렸습니다. 모니터마다 쓰고 있는 앱만 스테이지에 남기고 나머지는 앱별 카드로 묶어 왼쪽이나 오른쪽 가장자리에 둡니다. 카드를 클릭해 전환하고, Shift 클릭으로 두 앱을 나란히 띄우며, Win+Tab으로 모든 창을 한눈에 봅니다. Alt+Tab과 작업 표시줄은 그대로 쓸 수 있고, 종료하거나 충돌해도 모든 창이 원래대로 돌아옵니다."
       },
       "added": "2026-11-05T15:55:15Z",
-      "score": 71.3,
+      "score": 71.4,
       "likes": 2,
-      "stars": 36,
+      "stars": 37,
       "license": "MIT",
       "icon": "assets/icons/stage-manager-for-windows.webp",
       "shot": "assets/shots/stage-manager-for-windows.webp"
@@ -21616,7 +21616,7 @@
       "added": "2026-11-05T00:47:16Z",
       "score": 64.7,
       "likes": 0,
-      "stars": 285,
+      "stars": 287,
       "license": "MIT",
       "icon": "assets/icons/tangentry.webp",
       "shot": "assets/shots/tangentry.webp"
@@ -21651,9 +21651,9 @@
         "ko": "TanGit은 MyGo의 네이티브 UI에 Lazygit의 Git 엔진을 얹어 선택한 줄만 스테이징하고, 나란히 차이를 보고, 커밋 그래프에서 기록을 정리하며, 충돌을 헝크 단위로 해결하고, 언어 서버를 지원하는 내장 편집기에서 코드를 고칠 수 있습니다. macOS, Windows, Linux용으로 빌드되며 Electron이나 내장 브라우저를 쓰지 않고, 내려받는 파일은 약 12 MB, 메모리 사용량은 약 70 MB입니다."
       },
       "added": "2026-11-10T06:32:18Z",
-      "score": 75.2,
+      "score": 75.4,
       "likes": 1,
-      "stars": 57,
+      "stars": 59,
       "license": "MIT",
       "icon": "assets/icons/tangit.webp",
       "shot": "assets/shots/tangit.webp"
@@ -22115,9 +22115,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 앱으로, TikTok 계정을 지켜보다가 라이브가 시작되면 자동으로 녹화하며 브라우저를 띄워 둘 필요가 없습니다. 방송은 제공되는 최고 화질 그대로 FLV로 손대지 않고 저장하고, FFmpeg로 재인코딩 없이 MKV, MP4, TS 사본도 만들 수 있습니다. 공개 라이브는 계정 없이 녹화되며, TikTok이 접근을 제한하면 로그인 세션 쿠키를 쓸 수 있습니다."
       },
       "added": "2026-11-05T08:28:47Z",
-      "score": 51.5,
+      "score": 52.5,
       "likes": 0,
-      "stars": 3,
+      "stars": 4,
       "license": "MIT",
       "icon": "assets/icons/tiktok-live-recorder.webp",
       "shot": "assets/shots/tiktok-live-recorder.webp"
@@ -22357,9 +22357,9 @@
         "ko": "macOS와 Windows에서 보는 모든 것에 실시간 이중 언어 자막을. 자막 없는 애니메이션, VTuber 방송부터 게임과 회의까지 컴퓨터가 재생하는 소리를 듣고, 어떤 앱 위에든 각 문장과 번역을 보여줍니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 92.7,
+      "score": 92.8,
       "likes": 12,
-      "stars": 622,
+      "stars": 627,
       "license": "GPL-3.0",
       "icon": "assets/icons/tomoru.webp",
       "shot": "assets/shots/tomoru.webp"
@@ -22573,9 +22573,9 @@
         "ko": "LAN에서 파일을 공유하는 도구로, 데스크톱 클라이언트는 웹 뷰 없이 MyGo의 네이티브 UI로 그렸습니다. 저장 공간을 거의 차지하지 않고, 보내는 파일의 개수와 크기에 제한이 없으며, 공유에 비밀번호를 걸어 비밀번호 없이는 파일을 내려받을 수 없게 할 수 있습니다."
       },
       "added": "2026-11-11T04:36:43Z",
-      "score": 59.7,
+      "score": 60.8,
       "likes": 2,
-      "stars": 651,
+      "stars": 650,
       "license": "MIT",
       "icon": "assets/icons/transok.webp",
       "shot": "assets/shots/transok.webp"
@@ -22715,8 +22715,8 @@
         "ko": "개발자 도구와 몇 가지 미니게임을 한곳에 모은 데스크톱 앱입니다. 순수 Go로 작성하고 MyGo의 네이티브 UI로 그렸으며, JavaScript, HTML, CSS는 쓰지 않습니다."
       },
       "added": "2026-11-05T03:08:54Z",
-      "score": 52.8,
-      "likes": 7,
+      "score": 53.3,
+      "likes": 8,
       "stars": 1,
       "license": "MIT",
       "icon": "assets/icons/ttoy.webp",
@@ -22786,9 +22786,9 @@
         "ko": "tuios는 워크스페이스와 BSP 타일링을 갖춘 터미널 멀티플렉서이자 창 관리자입니다. 데몬이 세션을 유지하고 다른 머신에도 연결하며, 패널 속 코딩 에이전트가 작업 중인지, 응답을 기다리는지, 끝났는지 보여 주고 승인과 질문은 Inbox에 모읍니다. MyGo로 빌드하는 것은 MyGo의 네이티브 UI로 그린 데스크톱 앱 guios뿐이며, tuios 본체는 Bubble Tea로 만들어 터미널 안에서 실행됩니다."
       },
       "added": "2026-12-07T02:32:13Z",
-      "score": 85.0,
-      "likes": 0,
-      "stars": 6933,
+      "score": 87.6,
+      "likes": 1,
+      "stars": 6948,
       "license": "MIT",
       "icon": "assets/icons/tuios.webp",
       "shot": "assets/shots/tuios.webp"
@@ -23038,7 +23038,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 90.0,
       "likes": 3,
-      "stars": 2193,
+      "stars": 2201,
       "license": "AGPL-3.0",
       "icon": "assets/icons/uniclipboard.webp",
       "shot": "assets/shots/uniclipboard.webp"
@@ -23325,9 +23325,9 @@
         "ko": "HowToCook 레시피를 한 단계씩 따라 하게 해 주는 요리 앱입니다. 요리 모드는 전체 화면에 지금 단계만 보여 주고 타이머와 화면 켜짐 유지를 지원하며, 음성 명령은 기기에서 인식해 업로드하지 않습니다. 장보기 목록은 인원에 맞춰 분량이 조절됩니다. macOS·Windows 클라이언트는 Next.js 웹 프런트엔드를 MyGo로 실행하고, 선택 기능인 AI가 냉장고 재료로 메뉴를 추천하고 요리 중 질문에 답합니다."
       },
       "added": "2026-11-05T01:50:45Z",
-      "score": 54.6,
+      "score": 54.7,
       "likes": 2,
-      "stars": 44,
+      "stars": 45,
       "license": "NOASSERTION",
       "icon": "assets/icons/vibe-cook.webp",
       "shot": "assets/shots/vibe-cook.webp"
@@ -23362,8 +23362,8 @@
         "ko": "Go, MyGo, yt-dlp, FFmpeg로 만든 네이티브 데스크톱 동영상 다운로더. 동영상과 재생목록을 분석하고, 화질·오디오·자막·컨테이너를 고르고, 대기열로 다운로드를 관리하며, 로컬 미디어를 변환하고 다운로드 기록을 저장합니다."
       },
       "added": "2026-11-04T02:24:49Z",
-      "score": 71.9,
-      "likes": 5,
+      "score": 72.5,
+      "likes": 6,
       "stars": 11,
       "license": "MIT",
       "icon": "assets/icons/video-downloader.webp",
@@ -23854,7 +23854,7 @@
         "ko": "로컬에서 실행되는 AI 오디오 작업대 VoxFlow의 macOS 데스크톱 앱입니다. 음성 복제, 텍스트 설명만으로 하는 음색 디자인, 여러 캐릭터의 대화 합성, Suno 음악 생성을 지원합니다. MyGo는 프로젝트의 웹 UI를 네이티브 창에 띄우며, Python·MLX 백엔드와 모델은 CLI 안내에 따라 따로 설치해야 하고 Apple Silicon Mac에서만 동작합니다. 생성한 오디오는 ~/.voxflow/에 저장되어 CLI와 함께 씁니다."
       },
       "added": "2026-11-10T02:29:18Z",
-      "score": 59.7,
+      "score": 29.9,
       "likes": 0,
       "stars": 10,
       "license": "Apache-2.0",
@@ -23960,7 +23960,7 @@
       "added": "2026-11-05T14:23:33Z",
       "score": 81.6,
       "likes": 0,
-      "stars": 933,
+      "stars": 934,
       "license": "Apache-2.0",
       "icon": "assets/icons/voxtmini.webp",
       "shot": "assets/shots/voxtmini.webp"
@@ -24314,7 +24314,7 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows 서비스 관리자로, 함께 들어 있는 WinSW로 서비스를 설치, 시작, 중지합니다. 각 서비스는 %AppData%\\winswx\\services 아래의 폴더로 WinSW XML 설정과 로그를 담고, 별도의 winsw.exe 사본에서 실행되므로 앱을 업데이트하거나 제거할 수 있습니다. 서비스 작업에는 관리자 권한이 필요하며, 영어나 중국어로 표시됩니다."
       },
       "added": "2026-11-05T12:35:14Z",
-      "score": 33.9,
+      "score": 34.4,
       "likes": 0,
       "stars": 0,
       "license": "MIT",
@@ -24383,9 +24383,9 @@
         "ko": "macOS와 Windows용 할 일 앱입니다. Claude Code, Codex 같은 코딩 에이전트가 로컬 MCP 서버를 통해 작업 중인 저장소, 브랜치, PR을 알려 주면 내 할 일 옆에 표시됩니다. 할 일은 내 컴퓨터의 SQLite 파일에 저장되고, 로그인하면 다른 컴퓨터 및 Android 앱과 동기화됩니다. 데스크톱 앱은 MyGo의 네이티브 UI로 그렸고, Android 앱과 명령줄 도구는 따로 만듭니다."
       },
       "added": "2026-11-05T05:38:23Z",
-      "score": 48.8,
+      "score": 51.8,
       "likes": 0,
-      "stars": 0,
+      "stars": 1,
       "license": "AGPL-3.0",
       "icon": "assets/icons/withdo.webp",
       "shot": "assets/shots/withdo.webp"
@@ -24635,9 +24635,9 @@
         "ko": "macOS와 Windows에서 동작하는 플레이어로, MyGo의 네이티브 UI로 그렸으며 웹 프런트엔드가 없습니다. 자신의 TVBox 설정이나 IPTV 목록을 가져오면 제목으로 여러 소스를 한꺼번에 검색하고, 회선과 회차를 골라 재생하며, 재생 중에 소스를 바꾸거나 지난번에 보던 곳부터 이어 볼 수 있습니다. 자신의 클라우드 드라이브와 AList도 본인 계정으로 로그인하면 재생할 수 있습니다. 로컬 동영상 파일은 더블클릭으로 열리고 일반적인 형식을 지원하며, 탄막도 자동으로 매칭됩니다. 小幕는 플레이어일 뿐 영상 콘텐츠를 제공하지 않습니다."
       },
       "added": "2026-11-18T03:27:23Z",
-      "score": 86.9,
+      "score": 87.2,
       "likes": 16,
-      "stars": 129,
+      "stars": 137,
       "license": "MIT",
       "icon": "assets/icons/xiaomu-desktop.webp",
       "shot": "assets/shots/xiaomu-desktop.webp"
