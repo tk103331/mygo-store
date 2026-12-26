@@ -124,6 +124,11 @@
     "etag": "\"fcc2f468f1899675676addca94b75255\"",
     "size": 962
   },
+  "assets/icons/alma.webp": {
+    "url": "https://awesomemygo.dev/icons/alma.webp",
+    "etag": "\"d93f2468333c0b52a9d13ec18cd14a48\"",
+    "size": 4506
+  },
   "assets/icons/althea.webp": {
     "url": "https://awesomemygo.dev/icons/althea.webp",
     "etag": "\"efae124ab612f111b8bcd8a7fffa7595\"",
@@ -143,6 +148,11 @@
     "url": "https://awesomemygo.dev/icons/android-tools.webp",
     "etag": "\"5a5cca148a6cbb51c948d676d375b625\"",
     "size": 1166
+  },
+  "assets/icons/ani-rss-desktop.webp": {
+    "url": "https://awesomemygo.dev/icons/ani-rss-desktop.webp",
+    "etag": "\"8bcfc2669a6515f87d1e81b3a2bd020d\"",
+    "size": 3018
   },
   "assets/icons/anker-prime-desktop.webp": {
     "url": "https://awesomemygo.dev/icons/anker-prime-desktop.webp",
@@ -560,6 +570,11 @@
     "etag": "\"ff009fb1e63f3ba2d8a24235c5ff791b\"",
     "size": 2284
   },
+  "assets/icons/clatch.webp": {
+    "url": "https://awesomemygo.dev/icons/clatch.webp",
+    "etag": "\"5d010f156eb38ec6d678b95b630b8366\"",
+    "size": 1332
+  },
   "assets/icons/cleanzo.webp": {
     "url": "https://ailogo.yldm.ai/avatar/cleanzo.webp",
     "etag": "\"6af31d59-38c4\"",
@@ -957,6 +972,11 @@
     "etag": "\"591f05165d949405b48bcc2aefb41f37\"",
     "size": 2996
   },
+  "assets/icons/evwatch-monitor.webp": {
+    "url": "https://awesomemygo.dev/icons/evwatch-monitor.webp",
+    "etag": "\"b482ce62781c4b8901bf16777969d7aa\"",
+    "size": 938
+  },
   "assets/icons/febuildergba.webp": {
     "url": "https://awesomemygo.dev/icons/febuildergba.webp",
     "etag": "\"b56f56a03a68138972b3a52f5693cff2\"",
@@ -981,6 +1001,11 @@
     "url": "https://awesomemygo.dev/icons/feth-save-editor.webp",
     "etag": "\"977ea6c2a17376b4310a2067b1b53ac9\"",
     "size": 7138
+  },
+  "assets/icons/fettle.webp": {
+    "url": "https://awesomemygo.dev/icons/fettle.webp",
+    "etag": "\"1230ca468cde21a51e770e2f11c42c24\"",
+    "size": 2404
   },
   "assets/icons/finallyshell.webp": {
     "url": "https://awesomemygo.dev/icons/finallyshell.webp",
@@ -1021,6 +1046,11 @@
     "url": "https://awesomemygo.dev/icons/flowlog.webp",
     "etag": "\"2a7909203c78f162b338e0a1f80bc374\"",
     "size": 1622
+  },
+  "assets/icons/flowvision-for-windows.webp": {
+    "url": "https://awesomemygo.dev/icons/flowvision-for-windows.webp",
+    "etag": "\"961a88b3dfa67c6eedf5656042a65c4d\"",
+    "size": 3362
   },
   "assets/icons/fnmovie.webp": {
     "url": "https://awesomemygo.dev/icons/fnmovie.webp",
@@ -1575,6 +1605,11 @@
     "url": "https://awesomemygo.dev/icons/kotae.webp",
     "etag": "\"6974b99baa53081522b272fbeccf1b32\"",
     "size": 1132
+  },
+  "assets/icons/koto.webp": {
+    "url": "https://awesomemygo.dev/icons/koto.webp",
+    "etag": "\"60dff3f4c2c2c49997624ff762e02e96\"",
+    "size": 828
   },
   "assets/icons/kube-desk.webp": {
     "url": "https://awesomemygo.dev/icons/kube-desk.webp",
@@ -2889,6 +2924,11 @@
     "etag": "\"ddc26c1fca14962fb7c1c645664e05aa\"",
     "size": 2464
   },
+  "assets/icons/railmark.webp": {
+    "url": "https://awesomemygo.dev/icons/railmark.webp",
+    "etag": "\"76b24af32f839cb7b67444fdabb8598c\"",
+    "size": 2204
+  },
   "assets/icons/rainforest.webp": {
     "url": "https://awesomemygo.dev/icons/rainforest.webp",
     "etag": "\"80fa8d5d79fa776d2f83c0bd40c9d814\"",
@@ -3138,6 +3178,11 @@
     "url": "https://awesomemygo.dev/icons/smartimage-toolkit.webp",
     "etag": "\"37cd88d406a3fc8b26543a28f9f21a7c\"",
     "size": 1650
+  },
+  "assets/icons/snaparser.webp": {
+    "url": "https://awesomemygo.dev/icons/snaparser.webp",
+    "etag": "\"1d34083f9718f988ac5c4b9a9e8ac600\"",
+    "size": 1788
   },
   "assets/icons/snip.webp": {
     "url": "https://awesomemygo.dev/icons/snip.webp",
@@ -3811,6 +3856,11 @@
     "etag": "\"689ee41bfd2914bc82f7e7ed10f1049f\"",
     "size": 1704
   },
+  "assets/icons/yumebox.webp": {
+    "url": "https://awesomemygo.dev/icons/yumebox.webp",
+    "etag": "\"5c34ef8dbbc25eafff5309f977dd195c\"",
+    "size": 2966
+  },
   "assets/icons/yunji-uml.webp": {
     "url": "https://awesomemygo.dev/icons/yunji-uml.webp",
     "etag": "\"f786084e30f0636c481db3726e504f93\"",
@@ -3981,6 +4031,11 @@
     "etag": "\"9c8dea83982da4f3029cb2a3010948b7\"",
     "size": 36024
   },
+  "assets/shots/alma.webp": {
+    "url": "https://awesomemygo.dev/shots/alma.webp",
+    "etag": "\"61ca1c279c43cc01c524a00a16551eec\"",
+    "size": 14476
+  },
   "assets/shots/althea.webp": {
     "url": "https://awesomemygo.dev/shots/althea.webp",
     "etag": "\"2170a072d3ae06c0e40b4e4cecb4bf8f\"",
@@ -4000,6 +4055,11 @@
     "url": "https://awesomemygo.dev/shots/android-tools.webp",
     "etag": "\"a33291f24d0d873fb56ea890187cd94c\"",
     "size": 13532
+  },
+  "assets/shots/ani-rss-desktop.webp": {
+    "url": "https://awesomemygo.dev/shots/ani-rss-desktop.webp",
+    "etag": "\"4ef97e7ceb596d0bd4660a0b3289ff5d\"",
+    "size": 25472
   },
   "assets/shots/anker-prime-desktop.webp": {
     "url": "https://awesomemygo.dev/shots/anker-prime-desktop.webp",
@@ -4421,6 +4481,11 @@
     "etag": "\"3b94590703f03363350ecaea3e59294d\"",
     "size": 16402
   },
+  "assets/shots/clatch.webp": {
+    "url": "https://awesomemygo.dev/shots/clatch.webp",
+    "etag": "\"988d1bd8c3040ab87537c5dca39bca76\"",
+    "size": 36992
+  },
   "assets/shots/cleanzo.webp": {
     "url": "https://awesomemygo.dev/shots/cleanzo.webp",
     "etag": "\"29e821c203333c0fee5bdd03c063c81d\"",
@@ -4826,6 +4891,11 @@
     "etag": "\"d8279e550978e330cd7ab534c8715fde\"",
     "size": 18794
   },
+  "assets/shots/evwatch-monitor.webp": {
+    "url": "https://awesomemygo.dev/shots/evwatch-monitor.webp",
+    "etag": "\"d119cc9a0e558082ec1cdee39d49ba52\"",
+    "size": 12288
+  },
   "assets/shots/febuildergba.webp": {
     "url": "https://awesomemygo.dev/shots/febuildergba.webp",
     "etag": "\"814cf07dda0bf9d58b01385d10b2c02e\"",
@@ -4850,6 +4920,11 @@
     "url": "https://awesomemygo.dev/shots/feth-save-editor.webp",
     "etag": "\"5d1c0b6d7279d77c8dfe7265754880b8\"",
     "size": 25818
+  },
+  "assets/shots/fettle.webp": {
+    "url": "https://awesomemygo.dev/shots/fettle.webp",
+    "etag": "\"f22da5ad45c23105c424eea08ac7cca9\"",
+    "size": 39004
   },
   "assets/shots/finallyshell.webp": {
     "url": "https://awesomemygo.dev/shots/finallyshell.webp",
@@ -4890,6 +4965,11 @@
     "url": "https://awesomemygo.dev/shots/flowlog.webp",
     "etag": "\"8c13cda29ea7157ee0e686d6e02ea03d\"",
     "size": 38958
+  },
+  "assets/shots/flowvision-for-windows.webp": {
+    "url": "https://awesomemygo.dev/shots/flowvision-for-windows.webp",
+    "etag": "\"ea979d25e1f42500f885c0c1d5b3d075\"",
+    "size": 26628
   },
   "assets/shots/fnmovie.webp": {
     "url": "https://awesomemygo.dev/shots/fnmovie.webp",
@@ -5440,6 +5520,11 @@
     "url": "https://awesomemygo.dev/shots/kotae.webp",
     "etag": "\"9a5d05cec81dbba39ac59dc5e4b1a8db\"",
     "size": 31178
+  },
+  "assets/shots/koto.webp": {
+    "url": "https://awesomemygo.dev/shots/koto.webp",
+    "etag": "\"3d9f27f11e5b9d1bed9435abf2b37b25\"",
+    "size": 45680
   },
   "assets/shots/kube-desk.webp": {
     "url": "https://awesomemygo.dev/shots/kube-desk.webp",
@@ -6162,9 +6247,9 @@
     "size": 158006
   },
   "assets/shots/myvnc.webp": {
-    "url": "https://awesomemygo.dev/shots/myvnc.webp",
-    "etag": "\"425e587f855e801c2fbb5c59d1abb4a8\"",
-    "size": 47390
+    "url": "https://awesomemygo.dev/shots/myvnc-v0-10-12.webp",
+    "etag": "\"0ecca10c52a5f7f325c3301f19611fd6\"",
+    "size": 58350
   },
   "assets/shots/nagi.webp": {
     "url": "https://awesomemygo.dev/shots/nagi.webp",
@@ -6756,6 +6841,11 @@
     "etag": "\"3c735249a5bfaea477673c11e8e8a4ac\"",
     "size": 92084
   },
+  "assets/shots/railmark.webp": {
+    "url": "https://awesomemygo.dev/shots/railmark.webp",
+    "etag": "\"54149d04d8a8006eeecd13fc41c98f1f\"",
+    "size": 22808
+  },
   "assets/shots/rainforest.webp": {
     "url": "https://awesomemygo.dev/shots/rainforest.webp",
     "etag": "\"8a16c080ed6a82d1a85342df77a1c100\"",
@@ -7005,6 +7095,11 @@
     "url": "https://awesomemygo.dev/shots/smartimage-toolkit.webp",
     "etag": "\"d4494f9c2d9f1b3899d43b569eff1317\"",
     "size": 17586
+  },
+  "assets/shots/snaparser.webp": {
+    "url": "https://awesomemygo.dev/shots/snaparser.webp",
+    "etag": "\"600f667b363b5743e9598eb7fc9857d6\"",
+    "size": 42502
   },
   "assets/shots/snip.webp": {
     "url": "https://awesomemygo.dev/shots/snip.webp",
@@ -7685,6 +7780,11 @@
     "url": "https://awesomemygo.dev/shots/ytmgo.webp",
     "etag": "\"feb708dfa6588c4fbb1e82e53e81445c\"",
     "size": 45188
+  },
+  "assets/shots/yumebox.webp": {
+    "url": "https://awesomemygo.dev/shots/yumebox.webp",
+    "etag": "\"7a7869b714da0d9db44af52a4e17493c\"",
+    "size": 56066
   },
   "assets/shots/yunji-uml.webp": {
     "url": "https://awesomemygo.dev/shots/yunji-uml.webp",
