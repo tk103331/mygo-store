@@ -1859,6 +1859,11 @@
     "etag": "\"31c63247e78043249c6859e0804f840c\"",
     "size": 2370
   },
+  "assets/icons/magpie-pulse.webp": {
+    "url": "https://awesomemygo.dev/icons/magpie-pulse.webp",
+    "etag": "\"0c1e854fd96f309c6f266db6b43d2130\"",
+    "size": 2186
+  },
   "assets/icons/mami.webp": {
     "url": "https://awesomemygo.dev/icons/mami.webp",
     "etag": "\"16dd9d5f8cf2620dfb81b864f3869a92\"",
@@ -5770,6 +5775,11 @@
     "url": "https://awesomemygo.dev/shots/magpie-native-routing.webp",
     "etag": "\"d7d5fb3a67631111f90b57f1bdfa98d4\"",
     "size": 42078
+  },
+  "assets/shots/magpie-pulse.webp": {
+    "url": "https://awesomemygo.dev/shots/magpie-pulse.webp",
+    "etag": "\"70ddef034883f3e842969e90a62df6b9\"",
+    "size": 43592
   },
   "assets/shots/mami.webp": {
     "url": "https://awesomemygo.dev/shots/mami.webp",

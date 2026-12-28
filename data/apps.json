@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-25",
-  "syncedAt": "2026-12-26T10:03:31Z",
+  "syncedAt": "2026-12-28T11:35:30Z",
   "apps": [
     {
       "slug": "2048",
@@ -13369,6 +13369,43 @@
       "license": null,
       "icon": "assets/icons/magpie-native-routing.webp",
       "shot": "assets/shots/magpie-native-routing.webp"
+    },
+    {
+      "slug": "magpie-pulse",
+      "name": "Magpie Pulse",
+      "author": "jae-jae",
+      "kind": "native",
+      "platforms": [
+        "mac",
+        "win",
+        "linux"
+      ],
+      "group": "agents",
+      "category": null,
+      "url": "https://magpie-pulse.1team.top",
+      "repo": "jae-jae/magpie-pulse",
+      "identifier": "dev.magpie.pulse",
+      "summary": {
+        "en": "Native floating quota monitor for Magpie with edge-docked rings and reset countdowns.",
+        "zh-CN": "Magpie 原生悬浮额度监控：边缘圆环、重置倒计时与多账号实时追踪。",
+        "zh-TW": "Magpie 原生懸浮額度監控：邊緣圓環、重設倒數與多帳號即時追蹤。",
+        "ja": "Magpie 向けネイティブ浮遊クォータ監視。画面端リングとリセットカウントダウン。",
+        "ko": "Magpie용 네이티브 플로팅 쿼터 모니터. 화면 가장자리 링과 리셋 카운트다운."
+      },
+      "description": {
+        "en": "A lightweight native desktop quota monitor for Magpie built with MyGo, macOS first with experimental Windows and Linux builds. It docks along any screen edge or floats with Liquid Glass, Dark, and Light surfaces, showing short- and long-cycle usage rings, time-segmented pace hints, reset countdowns, sparklines, multi-provider pools, account privacy masking, and signed auto-updates.",
+        "zh-CN": "基于 MyGo 打造的轻量原生 Magpie 桌面额度监控工具（以 macOS 为主，提供实验性 Windows 与 Linux 构建）。可贴合任意屏幕边缘或自由悬浮，提供液态玻璃、深色与浅色外观，支持短长周期双圆环、时间分段进度与消耗节奏提示、重置倒计时、历史曲线、多服务商账号池、隐私脱敏与签名自动更新。",
+        "zh-TW": "基於 MyGo 打造的輕量原生 Magpie 桌面額度監控工具（以 macOS 為主，提供實驗性 Windows 與 Linux 建置）。可貼合任意螢幕邊緣或自由懸浮，提供液態玻璃、深色與淺色外觀，支援短長週期雙圓環、時間分段進度與消耗節奏提示、重設倒數、歷史曲線、多服務商帳號池、隱私遮罩與簽章自動更新。",
+        "ja": "MyGo で作られた Magpie 向けの軽量ネイティブデスクトップ・クォータ監視アプリです（macOS 優先、Windows・Linux 実験的ビルド対応）。画面端へのドッキングやフローティング表示に Liquid Glass・ダーク・ライト外観を備え、短期・長期の二重リング、時間分割ペース表示、リセットカウントダウン、履歴スパークライン、マルチプロバイダー対応、アカウント秘匿、署名付き自動更新をサポートします。",
+        "ko": "MyGo로 만든 Magpie용 경량 네이티브 데스크톱 쿼터 모니터입니다(macOS 우선, Windows·Linux 실험 빌드 지원). 화면 가장자리 도킹과 플로팅 모드, Liquid Glass·다크·라이트 테마를 지원하며, 단기·장기 이중 링, 시간 분할 페이스 힌트, 리셋 카운트다운, 이력 스파크라인, 멀티 프로바이더 풀, 계정 프라이버시 마스킹, 서명된 자동 업데이트를 제공합니다."
+      },
+      "added": "2026-12-28T09:26:00Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": "assets/icons/magpie-pulse.webp",
+      "shot": "assets/shots/magpie-pulse.webp"
     },
     {
       "slug": "mami",
