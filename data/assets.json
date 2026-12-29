@@ -822,6 +822,11 @@
     "etag": "\"1f33f9b45bd22dfaf6abf4f39c293f05\"",
     "size": 1348
   },
+  "assets/icons/diskkite.webp": {
+    "url": "https://awesomemygo.dev/icons/diskkite.webp",
+    "etag": "\"5d940a31c072e92c392e03ede5e31b9d\"",
+    "size": 9560
+  },
   "assets/icons/disklens.webp": {
     "url": "https://awesomemygo.dev/icons/disklens.webp",
     "etag": "\"00e903a2db747a411b1e1d8f15ab07c6\"",
@@ -4745,6 +4750,11 @@
     "url": "https://awesomemygo.dev/shots/dipper.webp",
     "etag": "\"04efbb5f3594b83bb05d004994f71446\"",
     "size": 32992
+  },
+  "assets/shots/diskkite.webp": {
+    "url": "https://awesomemygo.dev/shots/diskkite.webp",
+    "etag": "\"9aa90d2a2d9b79c7c0bf35dc7b396962\"",
+    "size": 77628
   },
   "assets/shots/disklens.webp": {
     "url": "https://awesomemygo.dev/shots/disklens.webp",

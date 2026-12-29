@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-25",
-  "syncedAt": "2026-12-28T11:35:30Z",
+  "syncedAt": "2026-12-29T11:01:19Z",
   "apps": [
     {
       "slug": "2048",
@@ -5955,6 +5955,42 @@
       "license": "MIT",
       "icon": "assets/icons/dipper.webp",
       "shot": "assets/shots/dipper.webp"
+    },
+    {
+      "slug": "diskkite",
+      "name": "DiskKite",
+      "author": "zkevindev",
+      "kind": "web",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "system",
+      "category": null,
+      "url": "https://github.com/zkevindev/DiskKite",
+      "repo": "zkevindev/DiskKite",
+      "summary": {
+        "en": "Find large files, duplicates and developer caches, then review what to remove.",
+        "zh-CN": "查找大文件、重复文件和开发缓存，逐项核对后再清理。",
+        "zh-TW": "找出大型檔案、重複檔案和開發工具快取，逐項確認後再清理。",
+        "ja": "大きなファイルや重複ファイル、開発ツールのキャッシュを探し、削除する項目を選べます。",
+        "ko": "대용량 파일, 중복 파일, 개발 도구 캐시를 찾고 삭제할 항목을 직접 선택합니다."
+      },
+      "description": {
+        "en": "DiskKite scans locally and shows disk usage by folder and app. Compare snapshots to see what grew, or inspect Git worktrees, container images and local AI models. Scans never delete files. A read-only CLI exports reports as JSON.",
+        "zh-CN": "DiskKite 在本机扫描，按目录和应用展示磁盘占用。你可以对比快照找出空间增长的来源，也可以查看 Git 工作树、容器镜像和本地 AI 模型的大小。扫描不会删除文件，只读命令行工具可导出 JSON 报告。",
+        "zh-TW": "DiskKite 在本機掃描，依資料夾與應用程式顯示磁碟用量。你可以比較快照，找出哪些項目占用的空間增加了，也能查看 Git 工作樹、容器映像檔與本機 AI 模型的大小。掃描不會刪除檔案，唯讀命令列工具可匯出 JSON 報告。",
+        "ja": "DiskKite は端末上でスキャンし、フォルダーやアプリごとにディスク使用量を表示します。スナップショットを比較して容量が増えた箇所を調べたり、Git の作業ツリー、コンテナイメージ、ローカル AI モデルのサイズを確認したりできます。スキャンでファイルが削除されることはありません。読み取り専用の CLI から JSON 形式でレポートを出力できます。",
+        "ko": "DiskKite는 기기에서 직접 스캔하고 폴더와 앱별로 디스크 사용량을 보여 줍니다. 스냅샷을 비교해 사용량이 늘어난 곳을 찾거나 Git 작업 트리, 컨테이너 이미지, 로컬 AI 모델의 크기를 확인할 수 있습니다. 스캔 중에는 파일을 삭제하지 않습니다. 읽기 전용 CLI로 JSON 보고서를 내보낼 수 있습니다."
+      },
+      "added": "2026-12-29T00:39:20Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": "assets/icons/diskkite.webp",
+      "shot": "assets/shots/diskkite.webp"
     },
     {
       "slug": "disklens",
