@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-25",
-  "syncedAt": "2026-12-29T11:01:19Z",
+  "syncedAt": "2026-12-31T10:59:16Z",
   "apps": [
     {
       "slug": "2048",
@@ -4006,6 +4006,43 @@
       "shot": "assets/shots/clash-go.webp"
     },
     {
+      "slug": "clash-moon",
+      "name": "Clash Moon",
+      "author": "Stinky Peach",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "network",
+      "category": null,
+      "url": "https://github.com/StinkyPeach/clash-moon",
+      "repo": "StinkyPeach/clash-moon",
+      "identifier": "com.clashmoon.app",
+      "summary": {
+        "en": "A modern native desktop client for Mihomo on Windows, Linux, and macOS.",
+        "zh-CN": "现代化的 Mihomo 原生桌面客户端，支持 Windows、Linux 和 macOS。",
+        "zh-TW": "現代化的 Mihomo 原生桌面用戶端，支援 Windows、Linux 和 macOS。",
+        "ja": "Windows、Linux、macOS に対応したモダンな Mihomo 用ネイティブデスクトップクライアント。",
+        "ko": "Windows, Linux, macOS를 지원하는 현대적인 Mihomo용 네이티브 데스크톱 클라이언트."
+      },
+      "description": {
+        "en": "Clash Moon is a modern native desktop proxy client for Mihomo on Windows, Linux, and macOS. It supports system proxy and TUN routing, subscription profiles, parallel latency tests, real-time traffic and connection monitoring, and system tray integration.",
+        "zh-CN": "Clash Moon 是一款基于 Mihomo 的现代化原生桌面代理客户端，适用于 Windows、Linux 和 macOS。支持系统代理和 TUN 路由，可管理订阅配置、并行测试多个节点的延迟、实时监控流量和连接状态，并集成系统托盘。",
+        "zh-TW": "Clash Moon 是一款基於 Mihomo 的現代化原生桌面代理用戶端，適用於 Windows、Linux 和 macOS。支援系統代理和 TUN 路由，可管理訂閱設定檔、同時測試多個節點的延遲、即時監控流量和連線狀態，並整合系統匣。",
+        "ja": "Clash Moon は、Windows、Linux、macOS に対応したモダンな Mihomo 用ネイティブデスクトッププロキシクライアントです。システムプロキシと TUN ルーティング、サブスクリプションプロファイルの管理、複数ノードの遅延の並列測定、トラフィックと接続状況のリアルタイム監視、システムトレイとの連携に対応しています。",
+        "ko": "Clash Moon은 Windows, Linux, macOS에서 사용할 수 있는 현대적인 Mihomo 기반 네이티브 데스크톱 프록시 클라이언트입니다. 시스템 프록시와 TUN 라우팅, 구독 프로필 관리, 여러 노드의 지연 시간 병렬 측정, 실시간 트래픽 및 연결 상태 모니터링, 시스템 트레이 연동을 지원합니다."
+      },
+      "added": "2026-12-27T02:30:04Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": "assets/icons/clash-moon.webp",
+      "shot": "assets/shots/clash-moon.webp"
+    },
+    {
       "slug": "clash-traffic",
       "name": "Clash Traffic",
       "author": "lufficc",
@@ -5522,6 +5559,35 @@
       "shot": "assets/shots/db-g.webp"
     },
     {
+      "slug": "dcexport",
+      "name": "DCExport",
+      "author": "sao-coding",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "chat",
+      "category": null,
+      "url": "https://github.com/sao-coding/dcexport",
+      "repo": "sao-coding/dcexport",
+      "identifier": "com.saocoding.dcexport",
+      "summary": {
+        "en": "Export Discord channel and DM history to DiscordChatExporter-compatible JSON for Dixi, with incremental sync, remembered channel selections, and a portable desktop app plus CLI."
+      },
+      "description": {
+        "en": "Export Discord channel and DM history to DiscordChatExporter-compatible JSON for Dixi, with incremental sync, remembered channel selections, and a portable desktop app plus CLI."
+      },
+      "added": "2026-12-27T15:44:31Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
+    },
+    {
       "slug": "debris",
       "name": "Debris",
       "author": "pampas9000",
@@ -5810,6 +5876,35 @@
       "shot": "assets/shots/dew.webp"
     },
     {
+      "slug": "dezirotransito",
+      "name": "DeziroTransito",
+      "author": "qiyuanhuakai",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "system",
+      "category": null,
+      "url": "https://deziro.qiyuaner.moe/#dezirotransito",
+      "repo": "qiyuanhuakai/dezirotransito",
+      "identifier": "io.github.qiyuanhuakai.dezirotransito",
+      "summary": {
+        "en": "A desktop file shelf that lets you collect files from multiple windows, preview and tag them, keep copies, and drag them out together；一款桌面文件架，可让你从多个窗口收集文件，进行预览、标记及保存副本，还能将它们一并拖出。"
+      },
+      "description": {
+        "en": "A desktop file shelf that lets you collect files from multiple windows, preview and tag them, keep copies, and drag them out together；一款桌面文件架，可让你从多个窗口收集文件，进行预览、标记及保存副本，还能将它们一并拖出。"
+      },
+      "added": "2026-12-29T09:31:08Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
+    },
+    {
       "slug": "dgopher",
       "name": "DGopher",
       "author": "saanuregh",
@@ -5960,7 +6055,7 @@
       "slug": "diskkite",
       "name": "DiskKite",
       "author": "zkevindev",
-      "kind": "web",
+      "kind": "native",
       "platforms": [
         "win",
         "linux",
@@ -5968,21 +6063,21 @@
       ],
       "group": "system",
       "category": null,
-      "url": "https://github.com/zkevindev/DiskKite",
+      "url": "https://zkevindev.github.io/DiskKite/",
       "repo": "zkevindev/DiskKite",
       "summary": {
-        "en": "Find large files, duplicates and developer caches, then review what to remove.",
-        "zh-CN": "查找大文件、重复文件和开发缓存，逐项核对后再清理。",
-        "zh-TW": "找出大型檔案、重複檔案和開發工具快取，逐項確認後再清理。",
-        "ja": "大きなファイルや重複ファイル、開発ツールのキャッシュを探し、削除する項目を選べます。",
-        "ko": "대용량 파일, 중복 파일, 개발 도구 캐시를 찾고 삭제할 항목을 직접 선택합니다."
+        "en": "Find large files, duplicates and developer caches. Review cleanup suggestions by risk.",
+        "zh-CN": "找出大文件、重复文件和开发缓存，按风险等级核对清理建议。",
+        "zh-TW": "找出大型檔案、重複檔案和開發工具快取，依風險等級檢視清理建議。",
+        "ja": "大きなファイルや重複ファイル、開発用キャッシュを探し、削除候補をリスク別に確認できます。",
+        "ko": "대용량 파일, 중복 파일, 개발 도구 캐시를 찾고 정리할 항목을 위험도별로 검토하세요."
       },
       "description": {
-        "en": "DiskKite scans locally and shows disk usage by folder and app. Compare snapshots to see what grew, or inspect Git worktrees, container images and local AI models. Scans never delete files. A read-only CLI exports reports as JSON.",
-        "zh-CN": "DiskKite 在本机扫描，按目录和应用展示磁盘占用。你可以对比快照找出空间增长的来源，也可以查看 Git 工作树、容器镜像和本地 AI 模型的大小。扫描不会删除文件，只读命令行工具可导出 JSON 报告。",
-        "zh-TW": "DiskKite 在本機掃描，依資料夾與應用程式顯示磁碟用量。你可以比較快照，找出哪些項目占用的空間增加了，也能查看 Git 工作樹、容器映像檔與本機 AI 模型的大小。掃描不會刪除檔案，唯讀命令列工具可匯出 JSON 報告。",
-        "ja": "DiskKite は端末上でスキャンし、フォルダーやアプリごとにディスク使用量を表示します。スナップショットを比較して容量が増えた箇所を調べたり、Git の作業ツリー、コンテナイメージ、ローカル AI モデルのサイズを確認したりできます。スキャンでファイルが削除されることはありません。読み取り専用の CLI から JSON 形式でレポートを出力できます。",
-        "ko": "DiskKite는 기기에서 직접 스캔하고 폴더와 앱별로 디스크 사용량을 보여 줍니다. 스냅샷을 비교해 사용량이 늘어난 곳을 찾거나 Git 작업 트리, 컨테이너 이미지, 로컬 AI 모델의 크기를 확인할 수 있습니다. 스캔 중에는 파일을 삭제하지 않습니다. 읽기 전용 CLI로 JSON 보고서를 내보낼 수 있습니다."
+        "en": "DiskKite uses a native MyGo interface to show how much disk space local AI models, coding agent caches, Git worktrees and container images use. Scans run locally and group items by risk so you can decide what to remove.",
+        "zh-CN": "DiskKite 在本机扫描，通过 MyGo 原生界面展示本地 AI 模型、编程助手缓存、Git 工作树和容器镜像的占用。体检结果分为推荐清理、需人工确认和建议保留三类，由你决定删什么。",
+        "zh-TW": "DiskKite 在本機掃描，透過 MyGo 原生介面顯示本機 AI 模型、程式設計助理快取、Git 工作樹和容器映像檔佔用的空間。掃描結果分為建議清理、需手動確認和建議保留三類，由你決定要刪除哪些項目。",
+        "ja": "DiskKite は端末上でスキャンし、ローカル AI モデル、コーディングエージェントのキャッシュ、Git ワークツリー、コンテナイメージの使用容量を MyGo のネイティブ UI に表示します。結果は削除推奨、要確認、保持推奨の 3 段階に分かれ、削除する項目は自分で選べます。",
+        "ko": "DiskKite는 기기에서 직접 스캔하고 로컬 AI 모델, 코딩 에이전트 캐시, Git 작업 트리, 컨테이너 이미지의 용량을 MyGo 네이티브 화면에 표시합니다. 정리 권장, 확인 필요, 보관 권장으로 나뉜 결과를 보고 삭제할 항목을 직접 선택할 수 있습니다."
       },
       "added": "2026-12-29T00:39:20Z",
       "score": 33.5,
@@ -10762,6 +10857,43 @@
       "shot": "assets/shots/jianshan.webp"
     },
     {
+      "slug": "jjgo",
+      "name": "jjgo",
+      "author": "zmj159809",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "dev",
+      "category": null,
+      "url": "https://zmj159809.github.io/jjgo/",
+      "repo": "zmj159809/jjgo",
+      "identifier": "io.github.zmj159809.jjgo",
+      "summary": {
+        "en": "Native cross-platform Jujutsu desktop client unifying the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history in one workbench.",
+        "zh-CN": "原生跨平台 Jujutsu 桌面客户端，将提交 DAG、变更 ID、工作区、差异对比、代码评审、GitHub PR 与可撤销操作历史整合于同一工作台。",
+        "zh-TW": "原生跨平台 Jujutsu 桌面用戶端，將提交 DAG、變更 ID、工作區、差異比對、程式碼審查、GitHub PR 與可復原操作歷史整合於同一工作台。",
+        "ja": "コミット DAG、チェンジ ID、ワークスペース、差分、コードレビュー、GitHub PR、取り消し可能な操作履歴を 1 つのワークベンチに統合した、クロスプラットフォーム対応の Jujutsu ネイティブデスクトップクライアント。",
+        "ko": "커밋 DAG, 체인지 ID, 워크스페이스, diff, 코드 리뷰, GitHub PR, 실행 취소 가능한 작업 기록을 하나의 워크벤치로 통합한 크로스 플랫폼 Jujutsu 네이티브 데스크톱 클라이언트입니다."
+      },
+      "description": {
+        "en": "jjgo is a native cross-platform desktop client for Jujutsu (jj), built to make the version control model approachable without hiding its power. It presents the commit DAG as an interactive graph where you can inspect commits, follow change IDs across rewrites, and navigate branches and bookmarks visually. Workspaces are managed from a single panel, so multiple working copies of the same repository stay organized. A built-in diff viewer highlights changes side by side and supports per-file staging and review. The integrated code review flow lets you read and comment on changes before they land, while GitHub pull request support connects local work directly to remote collaboration. Every action is recorded in an undoable operation history, so experiments are safe: you can step back through operations and restore earlier states at any time. jjgo runs natively on Windows, Linux and macOS, and is designed as a focused desktop workbench rather than a thin wrapper around the command line.",
+        "zh-CN": "jjgo 是一款原生跨平台的 Jujutsu（jj）桌面客户端，目标是让这套版本控制模型既易于上手又不失强大。它以可交互的图形展示提交 DAG，你可以查看提交、追踪重写前后的变更 ID，并以可视化方式浏览分支与书签。工作区在同一面板中统一管理，同一仓库的多个工作副本井然有序。内置差异查看器支持并排高亮改动，并可逐文件暂存与审阅。集成的代码评审流程让你在改动落地前阅读并评论，GitHub Pull Request 支持则把本地工作直接接入远程协作。所有操作都记录在可撤销的操作历史中，实验因此变得安全：你可以随时回退操作、恢复先前状态。jjgo 原生运行于 Windows、Linux 与 macOS，定位是一个专注的桌面工作台，而非命令行的简单封装。",
+        "zh-TW": "jjgo 是一款原生跨平台的 Jujutsu（jj）桌面用戶端，目標是讓這套版本控制模型既易於上手又不失強大。它以可互動的圖形展示提交 DAG，你可以檢視提交、追蹤重寫前後的變更 ID，並以視覺化方式瀏覽分支與書籤。工作區在同一面板中統一管理，同一儲存庫的多個工作副本井然有序。內建差異檢視器支援並排標示改動，並可逐檔案暫存與審閱。整合的程式碼審查流程讓你在改動落地前閱讀並評論，GitHub Pull Request 支援則把本機工作直接接入遠端協作。所有操作都記錄在可復原的操作歷史中，實驗因此變得安全：你可以隨時回復操作、還原先前的狀態。jjgo 原生執行於 Windows、Linux 與 macOS，定位是一個專注的桌面工作台，而非命令列的簡單封裝。",
+        "ja": "jjgo は Jujutsu（jj）向けのクロスプラットフォーム対応ネイティブデスクトップクライアントです。このバージョン管理モデルを、その力を損なわずに扱いやすくすることを目指しています。コミット DAG をインタラクティブなグラフとして表示し、コミットの確認、リライトをまたいだチェンジ ID の追跡、ブランチやブックマークの視覚的な移動ができます。ワークスペースは 1 つのパネルで管理され、同一リポジトリの複数の作業コピーを整理された状態に保ちます。内蔵の差分ビューアは変更を並べて強調表示し、ファイル単位のステージングとレビューに対応します。統合されたコードレビューの流れにより、変更が反映される前に読んでコメントでき、GitHub プルリクエスト対応によってローカルの作業をリモートの共同作業へ直接つなげられます。すべての操作は取り消し可能な操作履歴に記録されるため、実験は安全です。いつでも操作を巻き戻し、以前の状態に復元できます。jjgo は Windows、Linux、macOS 上でネイティブに動作し、コマンドラインの薄いラッパーではなく、集中して作業できるデスクトップワークベンチとして設計されています。",
+        "ko": "jjgo는 Jujutsu(jj)를 위한 크로스 플랫폼 네이티브 데스크톱 클라이언트로, 이 버전 관리 모델의 강력함을 그대로 유지하면서도 쉽게 다룰 수 있도록 만드는 것을 목표로 합니다. 커밋 DAG를 인터랙티브 그래프로 보여 주어 커밋을 살펴보고, 리라이트 전후의 체인지 ID를 추적하며, 브랜치와 북마크를 시각적으로 탐색할 수 있습니다. 워크스페이스는 하나의 패널에서 관리되어 같은 저장소의 여러 작업 복사본을 정돈된 상태로 유지합니다. 내장 diff 뷰어는 변경 사항을 나란히 강조 표시하고 파일 단위 스테이징과 검토를 지원합니다. 통합된 코드 리뷰 흐름을 통해 변경이 반영되기 전에 읽고 코멘트할 수 있으며, GitHub 풀 리퀘스트 지원으로 로컬 작업을 원격 협업에 바로 연결합니다. 모든 작업은 실행 취소 가능한 작업 기록에 남기 때문에 실험이 안전합니다. 언제든지 작업을 되돌리고 이전 상태로 복원할 수 있습니다. jjgo는 Windows, Linux, macOS에서 네이티브로 동작하며, 명령줄을 얇게 감싼 도구가 아니라 집중적인 작업을 위한 데스크톱 워크벤치로 설계되었습니다."
+      },
+      "added": "2026-12-31T00:00:00Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
+    },
+    {
       "slug": "joplin-lite",
       "name": "Joplin Lite",
       "author": "lsj5031",
@@ -11183,6 +11315,42 @@
       "license": "MIT",
       "icon": "assets/icons/kero.webp",
       "shot": "assets/shots/kero.webp"
+    },
+    {
+      "slug": "kestray",
+      "name": "Kestray",
+      "author": "Ciao1019",
+      "kind": "native",
+      "platforms": [
+        "mac",
+        "win"
+      ],
+      "group": "system",
+      "category": null,
+      "url": "https://kestray.wl.do",
+      "repo": "Ciao1019/kestray",
+      "identifier": "com.ciao1019.kestray",
+      "summary": {
+        "en": "Local desktop search for macOS and Windows with keyword, semantic, OCR, voice, and video subtitle search.",
+        "zh-CN": "纯 Go + MyGo 原生打造的完全本地桌面搜索客户端，支持毫秒级关键词、语义、图片 OCR、语音转写与视频字幕搜索。",
+        "zh-TW": "純 Go + MyGo 原生打造的完全本地桌面搜尋用戶端，支援毫秒級關鍵字、語意、圖片 OCR、語音轉寫與影片字幕搜尋。",
+        "ja": "完全ローカルのデスクトップ検索。キーワード・意味・OCR・音声・動画字幕検索に対応。",
+        "ko": "키워드·시맨틱·OCR·음성·동영상 자막을 지원하는 완전 로컬 데스크톱 검색 앱."
+      },
+      "description": {
+        "en": "Kestray is a fully local desktop search client for macOS and Windows built natively in Go with MyGo Native UI — no HTML, JavaScript, WebView, or Electron. Press the global shortcut to search filenames (including Chinese Pinyin), document full-text, PDF and image OCR, local EmbeddingGemma 2 semantic vectors, whisper.cpp audio transcripts with inline snippet playback, and video subtitles and keyframes, all strictly on-device with zero file uploads.",
+        "zh-CN": "Kestray 是一款完全运行在本机的桌面搜索客户端，支持 macOS 与 Windows，使用纯 Go 与 MyGo Native UI 原生开发，零 WebView 与 Electron。按下全局快捷键即可在同一个磨砂搜索框内搜索文件名（含中文拼音）、文档正文、PDF 与图片 OCR、基于 EmbeddingGemma 2 的本地语义向量、whisper.cpp 音频语音转写与片段试听，以及视频字幕与关键帧画面，所有索引与模型推理均在本地完成，不上传任何文件。",
+        "zh-TW": "Kestray 是一款完全在本機執行的桌面搜尋用戶端，支援 macOS 與 Windows，以純 Go 與 MyGo Native UI 原生開發，不含 WebView 與 Electron。按下全域快速鍵即可在同一個霧面搜尋框內搜尋檔名（含中文拼音）、文件全文、PDF 與圖片 OCR、基於 EmbeddingGemma 2 的本機語意向量、whisper.cpp 音訊語音轉寫與片段試聽，以及影片字幕與關鍵影格，所有索引與模型推論均在本機完成，不上傳任何檔案。",
+        "ja": "Kestray は macOS と Windows 向けの完全ローカル動作デスクトップ検索クライアントで、WebView や Electron を使わず Go と MyGo Native UI でネイティブに構築されています。グローバルショートカットから、ファイル名（中国語ピンイン対応）、文書全文、PDF・画像の OCR、EmbeddingGemma 2 によるローカルセマンティック検索、whisper.cpp の音声文字起こしとクリップ再生、動画の字幕やキーフレームまで、すべてのインデックス作成と推論を端末内で完結して検索できます。",
+        "ko": "Kestray는 WebView나 Electron 없이 순수 Go와 MyGo Native UI로 개발된 macOS·Windows용 완전 로컬 데스크톱 검색 클라이언트입니다. 전역 단축키를 눌러 파일명(중국어 병음 포함), 문서 전문, PDF 및 이미지 OCR, EmbeddingGemma 2 기반 로컬 시맨틱 벡터, whisper.cpp 오디오 음성 전사 및 구간 미리듣기, 동영상 자막과 키프레임까지 모든 인덱싱과 모델 추론을 기기 내에서 처리하며 파일을 외부로 업로드하지 않습니다."
+      },
+      "added": "2026-12-31T06:34:17Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": "assets/icons/kestray.webp",
+      "shot": "assets/shots/kestray.webp"
     },
     {
       "slug": "keyboard-lock",
@@ -12439,6 +12607,35 @@
       "shot": "assets/shots/lintel.webp"
     },
     {
+      "slug": "linux-file-look",
+      "name": "Linux File Look",
+      "author": "a145789",
+      "kind": "native",
+      "platforms": [
+        "win"
+      ],
+      "group": "system",
+      "category": null,
+      "url": "https://github.com/a145789/linux-file-look",
+      "repo": "a145789/linux-file-look",
+      "identifier": "dev.linuxfilelook.app",
+      "summary": {
+        "en": "A lightweight native Windows file browser for Linux servers over SSH/SFTP, read-only by default with built-in previews and an interactive shell.",
+        "zh-CN": "轻量级原生 Windows SSH/SFTP Linux 文件浏览器，默认只读，内置代码/Markdown/图片/音视频预览与交互式远程 Shell。"
+      },
+      "description": {
+        "en": "Linux File Look is a lightweight native Windows x64 desktop tool built with MyGo and pure Go (no WebView) for browsing Linux server files over SSH/SFTP like a local folder. It is read-only by default with multi-tab and multi-window browsing, list and large-icon views, drag-out copy and drag-in upload, read-only previews (code highlighting, Markdown, images, audio, and video), an on-demand interactive shell, and an optional opt-in Rust helper for remote thumbnails and faster read-only access.",
+        "zh-CN": "Linux File Look 是一款基于 Go 与 MyGo 原生 UI（无 WebView）打造的 Windows x64 桌面工具，用于像浏览本地文件夹一样通过 SSH/SFTP 查看 Linux 服务器文件。默认只读，支持多标签与多窗口、列表与大图标双视图、拖出复制与拖入上传、独立只读预览（代码高亮、Markdown、图片、音视频）、右键打开交互式远程 Shell，以及按连接显式启用的可选 Rust 远端缩略图与只读加速助手。"
+      },
+      "added": "2026-12-26T14:25:18Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
+    },
+    {
       "slug": "listenbox",
       "name": "Listenbox",
       "author": "listenbox",
@@ -12620,7 +12817,7 @@
     },
     {
       "slug": "live-calendar",
-      "name": "Live Calendar",
+      "name": "LiveDoki",
       "author": "Lonely0710",
       "kind": "native",
       "platforms": [
@@ -12630,21 +12827,21 @@
       "group": "media",
       "category": null,
       "url": "https://jpop-live-calendar.pages.dev/",
-      "repo": "Lonely0710/jpop-live-calendar",
+      "repo": "Lonely0710/live-doki-app",
       "identifier": "com.lonely.jpoplivecalendar",
       "summary": {
-        "en": "A calendar of Japanese music live shows, ticket lotteries and general sales from official sites.",
-        "zh-CN": "把日本音乐 Live 场次、抽选和一般发售从官方公告整理成一张日历。",
-        "zh-TW": "把日本音樂 Live 場次、抽選和一般發售從官方公告整理成一張行事曆。",
-        "ja": "日本の音楽ライブの公演、抽選受付、一般発売を公式発表から集めたカレンダー。",
-        "ko": "일본 음악 라이브 공연, 추첨 접수, 일반 판매를 공식 공지에서 모아 보여 주는 캘린더."
+        "en": "Track concerts in Japan, ticket lottery deadlines, results and general sales in one calendar.",
+        "zh-CN": "在一张日历里查看日本演唱会、抽选截止、当落公布和一般发售时间。",
+        "zh-TW": "用一份行事曆掌握日本演唱會、抽選截止、抽選結果公布和一般售票時間。",
+        "ja": "日本のライブ日程、チケットの抽選締切、当落発表、一般発売日をまとめて確認できるカレンダー。",
+        "ko": "일본 콘서트 일정과 티켓 추첨 마감일, 당첨자 발표일, 일반 예매일을 한 달력에서 확인하세요."
       },
       "description": {
-        "en": "A macOS and Windows calendar drawn with MyGo's native UI that gathers Japanese music live shows, ticket lottery rounds and general sales from official sites, RSS and Sony Music's public JSON, without logging in. It offers month, week, day and list views and a prefecture map, logs postponements and deadline changes, and syncs from the menu bar or tray, alerting three days before a lottery closes.",
-        "zh-CN": "用 MyGo 原生 UI 绘制的 macOS 与 Windows 日历，从官网、RSS 和 Sony Music 公开 JSON 汇总日本音乐的 Live 场次、抽选受付和一般发售，不登录，也不爬取票务平台。提供月、周、日、列表视图和都道府县地图，延期与截止时间变更都会留痕；常驻菜单栏或系统托盘同步，抽选截止前 3 天提醒。",
-        "zh-TW": "用 MyGo 原生 UI 繪製的 macOS 與 Windows 行事曆，從官網、RSS 和 Sony Music 公開 JSON 彙整日本音樂的 Live 場次、抽選受付和一般發售，不登入，也不爬取售票平台。提供月、週、日、列表檢視和都道府縣地圖，延期與截止時間變更都會留下紀錄；常駐選單列或系統匣同步，抽選截止前 3 天提醒。",
-        "ja": "MyGo のネイティブ UI で描かれた macOS・Windows 向けのカレンダー。公式サイト、RSS、Sony Music の公開 JSON から日本の音楽ライブの公演、抽選受付、一般発売を集め、ログインもチケットサイトのクロールもしません。月・週・日・リストの表示と都道府県別の地図があり、延期や締め切りの変更は履歴として残ります。メニューバーまたはシステムトレイに常駐して同期し、抽選締め切りの 3 日前に通知します。",
-        "ko": "MyGo의 네이티브 UI로 그린 macOS·Windows용 캘린더입니다. 공식 사이트, RSS, Sony Music 공개 JSON에서 일본 음악 라이브 공연, 추첨 접수, 일반 판매 일정을 모으며, 로그인하거나 티켓 사이트를 크롤링하지 않습니다. 월·주·일·목록 보기와 도도부현별 지도를 제공하고 연기나 마감 변경은 기록으로 남깁니다. 메뉴 막대나 시스템 트레이에 상주하며 동기화하고, 추첨 마감 3일 전에 알려 줍니다."
+        "en": "LiveDoki (formerly Live Calendar) brings official concert and ticket announcements to a native calendar for macOS and Windows. Browse shows by date or prefecture, check times in Japan Standard Time and open the original announcement for details. Get a reminder 1, 3 or 7 days before a lottery closes, or turn reminders off.",
+        "zh-CN": "LiveDoki（原 Live Calendar）从官方公告整理日本演出和票务日程，支持 macOS 和 Windows。可以按日期查看演出，也可以在地图上按都道府县找场次。时间统一按日本标准时间显示，每条日程都能回到公告原文。抽选截止提醒可提前 1、3 或 7 天，也可关闭。",
+        "zh-TW": "LiveDoki（原名 Live Calendar）從官方公告彙整日本演出與售票資訊，支援 macOS 和 Windows。可依日期查看演出，或在地圖上依都道府縣尋找場次。所有時間均以日本標準時間顯示，每筆行程都能連回公告原文。可設定在抽選截止前 1、3 或 7 天收到提醒，也可關閉提醒。",
+        "ja": "LiveDoki（旧称 Live Calendar）は、公式のお知らせから公演やチケットの情報をまとめる macOS と Windows 向けのカレンダーです。日付で公演を探したり、地図から都道府県ごとの公演を確認したりできます。時刻はすべて日本時間で表示され、各予定から公式のお知らせを開けます。抽選の締切通知は 1 日前、3 日前、7 日前から選べるほか、オフにもできます。",
+        "ko": "LiveDoki(이전 이름 Live Calendar)는 공식 공지에서 일본 공연과 티켓 일정을 모아 보여 주는 macOS 및 Windows용 캘린더입니다. 날짜별로 공연을 찾거나 지도에서 도도부현별로 살펴볼 수 있습니다. 모든 시각은 일본 표준시로 표시되며 각 일정에서 공식 공지 원문을 열 수 있습니다. 추첨 마감 알림은 1일 전, 3일 전, 7일 전 중에서 선택하거나 끌 수 있습니다."
       },
       "added": "2026-11-05T09:41:01Z",
       "score": 38.3,
@@ -23910,6 +24107,45 @@
       "license": "MIT",
       "icon": "assets/icons/t2-desktop.webp",
       "shot": "assets/shots/t2-desktop.webp"
+    },
+    {
+      "slug": "tailchat",
+      "name": "TailChat",
+      "author": "jae-jae",
+      "kind": "native",
+      "platforms": [
+        "mac",
+        "win",
+        "linux",
+        "ios",
+        "android"
+      ],
+      "group": "chat",
+      "category": null,
+      "url": "https://tailchat.1team.top",
+      "repo": "jae-jae/tailchat",
+      "identifier": "dev.tailchat.app",
+      "summary": {
+        "en": "Account-free, pure-Go P2P messaging and file transfer across your phone, computer, and TV.",
+        "zh-CN": "不用账号、不经云端的纯 Go 跨设备文字与原图大文件互传工具，支持手机、电脑与电视。",
+        "zh-TW": "不用帳號、不經雲端的純 Go 跨裝置文字與原圖大檔互傳工具，支援手機、電腦與電視。",
+        "ja": "アカウント不要・クラウド不要の純 Go 製 P2P テキスト＆原画ファイル転送アプリ。",
+        "ko": "계정과 클라우드 없이 기기 간 텍스트와 원본 파일을 주고받는 순수 Go P2P 전송 앱."
+      },
+      "description": {
+        "en": "TailChat links your own phones, computers, and Android TVs into one private, end-to-end encrypted device group with no accounts or cloud servers. Pair devices by QR code to share text, original uncompressed photos, and resumable multi-GB files directly over LAN or across networks, organize topics into channels, optionally run a Docker/headless NAS node, and push messages or files from AI tools via MCP or CLI.",
+        "zh-CN": "TailChat 将你的手机、电脑与 Android TV 连成一个私密、端到端加密的设备小群，无需注册账号，也不经由云端存储数据。扫码一次即可完成配对，在局域网直连或跨网络环境下互传文字、无压缩原图原视频与可断点续传的 GB 级大文件；支持多频道整理与全文搜索、NAS/Docker 常驻节点，以及通过 MCP 与 CLI 让 AI 工具直接把结果和文件推送到手机。",
+        "zh-TW": "TailChat 將你的手機、電腦與 Android TV 連成一個私密、端到端加密的裝置小群，無需註冊帳號，也不經由雲端儲存資料。掃碼一次即可完成配對，在區網直連或跨網路環境下互傳文字、無壓縮原圖原影片與可斷點續傳的 GB 級大檔；支援多頻道整理與全文搜尋、NAS/Docker 常駐節點，以及透過 MCP 與 CLI 讓 AI 工具直接把結果與檔案推送到手機。",
+        "ja": "TailChat はアカウントやクラウドサーバーを使わずに、自分のスマホ・PC・Android TV をひとつのエンドツーエンド暗号化プライベートグループにつなぐアプリです。QR コードでペアリングするだけで、LAN 直結やネットワーク越しにテキスト・無圧縮のオリジナル写真や動画・レジューム対応の大容量ファイルを高速転送でき、チャンネル管理や検索、NAS/Docker 常駐ノード、MCP や CLI 経由での AI ツールからの通知・ファイル送信にも対応しています。",
+        "ko": "TailChat은 계정이나 클라우드 서버 없이 내 스마트폰·PC·Android TV를 하나의 종단간 암호화 비공개 기기 그룹으로 연결해 줍니다. QR 코드 한 번으로 페어링해 LAN 직결 또는 외부 네트워크에서 텍스트, 무압축 원본 사진·동영상, 이어받기를 지원하는 대용량 파일을 빠르게 주고받을 수 있으며, 채널별 정리·검색, NAS/Docker 상시 노드, MCP·CLI를 통한 AI 도구 전송까지 지원합니다."
+      },
+      "added": "2026-12-28T09:05:00Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": "assets/icons/tailchat.webp",
+      "shot": "assets/shots/tailchat.webp"
     },
     {
       "slug": "tailsplit",

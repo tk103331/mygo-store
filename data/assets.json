@@ -555,6 +555,11 @@
     "etag": "\"d19247e50ac1126404cb1cbf7a50db29\"",
     "size": 978
   },
+  "assets/icons/clash-moon.webp": {
+    "url": "https://awesomemygo.dev/icons/clash-moon.webp",
+    "etag": "\"db0e3f82bff0113b1ed72dd656ff3e1f\"",
+    "size": 4662
+  },
   "assets/icons/clash-traffic.webp": {
     "url": "https://awesomemygo.dev/icons/clash-traffic.webp",
     "etag": "\"eb7ffc72d5106b9c3807d5056a465dfb\"",
@@ -1551,6 +1556,11 @@
     "lastModified": "Tue, 10 Nov 2026 13:34:17 GMT",
     "size": 18790
   },
+  "assets/icons/kestray.webp": {
+    "url": "https://awesomemygo.dev/icons/kestray.webp",
+    "etag": "\"918810bdcf37177822dc99d8469ff823\"",
+    "size": 4030
+  },
   "assets/icons/keyboard-lock.webp": {
     "url": "https://awesomemygo.dev/icons/keyboard-lock.webp",
     "etag": "\"f43f18c066adcffaf5f06dad8907619f\"",
@@ -1755,8 +1765,8 @@
   },
   "assets/icons/live-calendar.webp": {
     "url": "https://awesomemygo.dev/icons/live-calendar.webp",
-    "etag": "\"e6ef4992d02f4f5ef5df977ffd3dbe8c\"",
-    "size": 2410
+    "etag": "\"8d64d45b588bd4b7fcac6e8de5b71f11\"",
+    "size": 3470
   },
   "assets/icons/live-mygo.webp": {
     "url": "https://awesomemygo.dev/icons/live-mygo.webp",
@@ -3324,6 +3334,11 @@
     "etag": "\"95c921642ae7ffa519e62d593ccf2822\"",
     "size": 2464
   },
+  "assets/icons/tailchat.webp": {
+    "url": "https://awesomemygo.dev/icons/tailchat.webp",
+    "etag": "\"efaf4adb37f2a4b8269e5bac780752bc\"",
+    "size": 2730
+  },
   "assets/icons/tailsplit.webp": {
     "url": "https://awesomemygo.dev/icons/tailsplit.webp",
     "etag": "\"fc3db880ef20a4a2d0bcfcf7de5de1bf\"",
@@ -4476,6 +4491,11 @@
     "etag": "\"138492dc4273086047f0b9816dc694f8\"",
     "size": 4492
   },
+  "assets/shots/clash-moon.webp": {
+    "url": "https://awesomemygo.dev/shots/clash-moon.webp",
+    "etag": "\"f37334278caa6a4a2ec798edcc6c75af\"",
+    "size": 76306
+  },
   "assets/shots/clash-traffic.webp": {
     "url": "https://awesomemygo.dev/shots/clash-traffic.webp",
     "etag": "\"ceb3a821890ec818ce74c9cf32e1a0af\"",
@@ -4753,8 +4773,8 @@
   },
   "assets/shots/diskkite.webp": {
     "url": "https://awesomemygo.dev/shots/diskkite.webp",
-    "etag": "\"9aa90d2a2d9b79c7c0bf35dc7b396962\"",
-    "size": 77628
+    "etag": "\"25faaa0d5a42d0e620f1d61dcb1f0e7e\"",
+    "size": 69950
   },
   "assets/shots/disklens.webp": {
     "url": "https://awesomemygo.dev/shots/disklens.webp",
@@ -5476,6 +5496,11 @@
     "etag": "\"4dcc71dd8bf9b99a147ea087d8889c1d\"",
     "size": 40268
   },
+  "assets/shots/kestray.webp": {
+    "url": "https://awesomemygo.dev/shots/kestray.webp",
+    "etag": "\"290a7c750fac902a556cd3cd6a6097c2\"",
+    "size": 22464
+  },
   "assets/shots/keyboard-lock.webp": {
     "url": "https://awesomemygo.dev/shots/keyboard-lock.webp",
     "etag": "\"8536dd76792c7c75a09acd63c66c4fb9\"",
@@ -5678,8 +5703,8 @@
   },
   "assets/shots/live-calendar.webp": {
     "url": "https://awesomemygo.dev/shots/live-calendar.webp",
-    "etag": "\"9357ba1de6a4956e8c181015a91e6df2\"",
-    "size": 51676
+    "etag": "\"a51685d90fd2484080d34b04f0994026\"",
+    "size": 55314
   },
   "assets/shots/live-mygo.webp": {
     "url": "https://awesomemygo.dev/shots/live-mygo.webp",
@@ -7250,6 +7275,11 @@
     "url": "https://awesomemygo.dev/shots/t2-desktop.webp",
     "etag": "\"fb6853c52127fdfd368f285eaad1195c\"",
     "size": 83206
+  },
+  "assets/shots/tailchat.webp": {
+    "url": "https://awesomemygo.dev/shots/tailchat.webp",
+    "etag": "\"10e3919072c6f10e8fcf6282eab3c639\"",
+    "size": 58124
   },
   "assets/shots/tailsplit.webp": {
     "url": "https://awesomemygo.dev/shots/tailsplit.webp",
