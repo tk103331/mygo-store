@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-25",
-  "syncedAt": "2026-12-31T10:59:16Z",
+  "syncedAt": "2027-01-01T11:08:59Z",
   "apps": [
     {
       "slug": "2048",
@@ -14704,6 +14704,35 @@
       "license": "MIT",
       "icon": "assets/icons/minimuse.webp",
       "shot": "assets/shots/minimuse.webp"
+    },
+    {
+      "slug": "miora",
+      "name": "Miora",
+      "author": "ywxzm03",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "notes",
+      "category": null,
+      "url": "https://miora.ink/",
+      "repo": "ywxzm03/Miora",
+      "identifier": "io.github.ywxzm03.miora",
+      "summary": {
+        "en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+      },
+      "description": {
+        "en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+      },
+      "added": "2026-12-31T12:11:08Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
     },
     {
       "slug": "mira",
